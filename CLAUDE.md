@@ -10,4 +10,5 @@
 - Nazwy drużyn w repo są w pisowni football-data.co.uk (np. „Man United”, „Ath Madrid”) – przy łączeniu
   z bazą artefaktu dopasowuj nazwy rozsądnie.
 - Zmiany modelu testuj na danych syntetycznych lokalnie, a decyzję o wdrożeniu opieraj na `reports/backtest.md`.
-- Commituj i pushuj tylko na prośbę użytkownika lub w ramach zadania, które on zlecił.
+- Użytkownik pozwolił (9.11.2026) zapisywać poprawki modelu bezpośrednio na gałąź main tego repozytorium.
+  Zadania zaplanowane (symulacja) tylko czytają repo – nie zapisują do niego.
