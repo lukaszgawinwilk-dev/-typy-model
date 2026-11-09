@@ -18,7 +18,7 @@ from .data_prep import load_matches, model_targets, resolve_team
 from .dixon_coles import fit, markets
 from .stats_model import add_cards, prob_over, team_expect
 
-DAYS_AHEAD = 3
+DAYS_AHEAD = 7
 DEFAULT = {"xi": 0.0019, "blend": 0.5, "threshold": 0.70, "min_odds": 1.20}
 
 

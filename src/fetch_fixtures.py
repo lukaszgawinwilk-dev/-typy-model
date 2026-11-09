@@ -17,7 +17,7 @@ ESPN_LEAGUES = {
     "eng.1": "EPL", "eng.2": "Championship", "esp.1": "LaLiga", "ita.1": "SerieA",
     "ger.1": "Bundesliga", "fra.1": "Ligue1", "por.1": "LigaPortugal", "pol.1": "Ekstraklasa",
 }
-DAYS_AHEAD = 3
+DAYS_AHEAD = 7
 
 
 def _american_to_decimal(ml) -> float | None:
@@ -34,7 +34,7 @@ def _american_to_decimal(ml) -> float | None:
 
 def fetch(days: int = DAYS_AHEAD) -> pd.DataFrame:
     rows = []
-    today = dt.datetime.utcnow().date()
+    today = dt.datetime.now(dt.timezone.utc).date()
     for code, league in ESPN_LEAGUES.items():
         for k in range(days + 1):
             d = (today + dt.timedelta(days=k)).strftime("%Y%m%d")
