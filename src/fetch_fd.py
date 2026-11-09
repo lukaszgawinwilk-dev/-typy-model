@@ -64,7 +64,11 @@ def _get(url: str, tries: int = 3) -> bytes | None:
 
 
 def _read_csv(raw: bytes) -> pd.DataFrame:
-    return pd.read_csv(io.BytesIO(raw), encoding="latin-1", on_bad_lines="skip")
+    if raw.startswith(b"\xef\xbb\xbf"):  # BOM UTF-8 – inaczej pierwsza kolumna nazywa się "ï»¿Div"
+        raw = raw[3:]
+    df = pd.read_csv(io.BytesIO(raw), encoding="latin-1", on_bad_lines="skip")
+    df.columns = [str(c).strip() for c in df.columns]
+    return df
 
 
 def _normalize(df: pd.DataFrame, league: str, season: str | None) -> pd.DataFrame:
@@ -144,9 +148,12 @@ def fetch_fixtures() -> pd.DataFrame:
             if not part.empty:
                 frames.append(_normalize(part, "Ekstraklasa", None))
     if not frames:
+        print("football-data: brak nadchodzących meczów w fixtures.csv")
         return pd.DataFrame()
     fx = pd.concat(frames, ignore_index=True)
-    return fx[["date", "time", "league", "home", "away", "odds_h", "odds_d", "odds_a", "odds_o25", "odds_u25"]]
+    fx["source"] = "football-data"
+    print(f"football-data fixtures: {fx.groupby('league').size().to_dict()}")
+    return fx[["date", "time", "league", "home", "away", "odds_h", "odds_d", "odds_a", "odds_o25", "odds_u25", "source"]]
 
 
 def main() -> None:
@@ -164,9 +171,12 @@ def main() -> None:
     print(f"Zapisano data/matches.csv: {len(matches)} meczów")
 
     fx = fetch_fixtures()
+    fx_path = DATA / "fixtures.csv"
     if not fx.empty:
-        fx.to_csv(DATA / "fixtures.csv", index=False)
+        fx.to_csv(fx_path, index=False)
         print(f"Zapisano data/fixtures.csv: {len(fx)} meczów")
+    elif fx_path.exists():
+        fx_path.unlink()  # stary terminarz – ESPN uzupełni
 
 
 if __name__ == "__main__":

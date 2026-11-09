@@ -72,7 +72,13 @@ def walk_forward(df: pd.DataFrame, league: str, xi: float, start: pd.Timestamp) 
                    "away": r["away"], "gh": int(r["gh"]), "ga": int(r["ga"]),
                    "lh": lam[0], "la": lam[1]}
             row.update({f"p_{k}": v for k, v in m.items()})
-            mh, md, ma = novig(r.get("odds_h"), r.get("odds_d"), r.get("odds_a"))
+            # kursy przedmeczowe; gdy brak (Ekstraklasa) – kursy zamknięcia
+            oh, od, oa = r.get("odds_h"), r.get("odds_d"), r.get("odds_a")
+            if pd.isna(oh):
+                oh, od, oa = r.get("close_h"), r.get("close_d"), r.get("close_a")
+                r = r.copy()
+                r["odds_h"], r["odds_d"], r["odds_a"] = oh, od, oa
+            mh, md, ma = novig(oh, od, oa)
             mo, mu = novig(r.get("odds_o25"), r.get("odds_u25"))
             row.update({"m_1": mh, "m_X": md, "m_2": ma, "m_Over_2.5": mo, "m_Under_2.5": mu,
                         "odds_1": r.get("odds_h"), "odds_X": r.get("odds_d"), "odds_2": r.get("odds_a"),
@@ -237,7 +243,10 @@ def main() -> None:
         if best is None:
             continue
         xi, ll, rows = best
-        wbest = min(BLEND_GRID, key=lambda w: logloss_1x2(rows, w))
+        if rows["m_1"].notna().sum() >= 50:
+            wbest = min(BLEND_GRID, key=lambda w: logloss_1x2(rows, w))
+        else:
+            wbest = 1.0  # brak kursów – sam model
         params["xi"][lg] = xi
         params["xg_weight"][lg] = xgw
         params["blend"][lg] = wbest

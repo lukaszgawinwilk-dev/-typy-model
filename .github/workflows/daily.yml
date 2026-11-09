@@ -35,6 +35,10 @@ jobs:
       - name: Pobranie danych (football-data.co.uk)
         run: python -m src.fetch_fd
 
+      - name: Terminarz zapasowy (ESPN)
+        continue-on-error: true
+        run: python -m src.fetch_fixtures
+
       - name: Pobranie xG (Understat)
         continue-on-error: true
         run: python -m src.fetch_understat
