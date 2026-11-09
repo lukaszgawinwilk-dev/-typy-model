@@ -40,6 +40,11 @@ ALIASES = {
     "Hamburger SV": "Hamburg",
     "Paris Saint Germain": "Paris SG",
     "Saint-Etienne": "St Etienne",
+    "Stade Rennais": "Rennes",
+    "Stade Brestois 29": "Brest",
+    "Olympique Lyonnais": "Lyon",
+    "Olympique de Marseille": "Marseille",
+    "Deportivo": "La Coruna",
     # pisownia ESPN
     "Brighton & Hove Albion": "Brighton",
     "AFC Bournemouth": "Bournemouth",
