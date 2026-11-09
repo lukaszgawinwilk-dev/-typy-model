@@ -31,6 +31,7 @@ ALIASES = {
     "Parma Calcio 1913": "Parma",
     "Bayer Leverkusen": "Leverkusen",
     "Borussia M.Gladbach": "M'gladbach",
+    "Borussia Mönchengladbach": "M'gladbach",
     "Borussia Dortmund": "Dortmund",
     "Eintracht Frankfurt": "Ein Frankfurt",
     "FC Cologne": "FC Koln",
@@ -39,7 +40,53 @@ ALIASES = {
     "Hamburger SV": "Hamburg",
     "Paris Saint Germain": "Paris SG",
     "Saint-Etienne": "St Etienne",
+    # pisownia ESPN
+    "Brighton & Hove Albion": "Brighton",
+    "AFC Bournemouth": "Bournemouth",
+    "Tottenham Hotspur": "Tottenham",
+    "West Ham United": "West Ham",
+    "Leeds United": "Leeds",
+    "Ipswich Town": "Ipswich",
+    "Leicester City": "Leicester",
+    "Hull City": "Hull",
+    "Atlético Madrid": "Ath Madrid",
+    "Bayern Munich": "Bayern Munich",
+    "Paris Saint-Germain": "Paris SG",
+    "Internazionale": "Inter",
+    "AS Roma": "Roma",
+    "Sporting CP": "Sp Lisbon",
+    "SC Braga": "Sp Braga",
+    "FC Porto": "Porto",
+    "SL Benfica": "Benfica",
+    "1. FC Union Berlin": "Union Berlin",
+    "1. FC Köln": "FC Koln",
+    "1. FC Heidenheim 1846": "Heidenheim",
+    "TSG Hoffenheim": "Hoffenheim",
+    "VfB Stuttgart": "Stuttgart",
+    "VfL Wolfsburg": "Wolfsburg",
+    "SC Freiburg": "Freiburg",
+    "Werder Bremen": "Werder Bremen",
+    "Queens Park Rangers": "QPR",
+    "Sheffield Wednesday": "Sheffield Weds",
+    "Wolverhampton": "Wolves",
 }
+
+
+def resolve_team(name: str, teams: list[str], cutoff: float = 0.62) -> str | None:
+    """Dopasowuje nazwę z terminarza (np. ESPN) do nazwy w danych football-data."""
+    if name in teams:
+        return name
+    alias = ALIASES.get(name)
+    if alias in teams:
+        return alias
+    best, best_s = None, 0.0
+    for t in teams:
+        s = _sim(alias or name, t)
+        if _norm(t) and (_norm(t) in _norm(name) or _norm(name) in _norm(t)):
+            s = max(s, 0.9)
+        if s > best_s:
+            best, best_s = t, s
+    return best if best_s >= cutoff else None
 
 
 def _norm(s: str) -> str:

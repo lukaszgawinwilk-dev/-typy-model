@@ -14,7 +14,7 @@ import pandas as pd
 
 from .backtest import MARGIN, MARKET_GROUP, PICK_MARKETS, calibrate, novig
 from .common import DATA, PRED_DIR, REPORTS
-from .data_prep import load_matches, model_targets
+from .data_prep import load_matches, model_targets, resolve_team
 from .dixon_coles import fit, markets
 from .stats_model import add_cards, prob_over, team_expect
 
@@ -53,10 +53,15 @@ def main() -> None:
         if model is None:
             continue
         for _, r in part.iterrows():
-            lam = model.lambdas(r["home"], r["away"])
+            home_m = resolve_team(r["home"], model.teams)
+            away_m = resolve_team(r["away"], model.teams)
+            if home_m is None or away_m is None or home_m == away_m:
+                print(f"  nie dopasowano: {lg} {r['home']} – {r['away']}")
+                continue
+            lam = model.lambdas(home_m, away_m)
             if lam is None:
                 continue
-            raw = markets(model.predict(r["home"], r["away"], lam))
+            raw = markets(model.predict(home_m, away_m, lam))
             mh, md, ma = novig(r.get("odds_h"), r.get("odds_d"), r.get("odds_a"))
             mo, mu = novig(r.get("odds_o25"), r.get("odds_u25"))
             mk_market = {"1": mh, "X": md, "2": ma, "Over_2.5": mo, "Under_2.5": mu}
@@ -82,7 +87,7 @@ def main() -> None:
                     best = {"market": mk, "prob": p, "odds": odds, "oddsEstimated": est}
             stats = {}
             for st in ("shots", "sot", "cards"):
-                e = team_expect(dfc[dfc["league"] == lg], today, r["home"], r["away"], st)
+                e = team_expect(dfc[dfc["league"] == lg], today, home_m, away_m, st)
                 if e:
                     stats[st] = {"home": round(e[0], 2), "away": round(e[1], 2)}
             stat_tips = []
