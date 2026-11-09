@@ -18,7 +18,7 @@ from .data_prep import load_matches, model_targets, resolve_team
 from .dixon_coles import fit, markets
 from .stats_model import add_cards, prob_over, team_expect
 
-DAYS_AHEAD = 7
+DAYS_AHEAD = 14
 DEFAULT = {"xi": 0.0019, "blend": 0.5, "threshold": 0.70, "min_odds": 1.20}
 
 
@@ -33,7 +33,10 @@ def main() -> None:
     if not fx_path.exists():
         print("Brak data/fixtures.csv – nic do prognozowania.")
         return
-    fx = pd.read_csv(fx_path)
+    try:
+        fx = pd.read_csv(fx_path)
+    except pd.errors.EmptyDataError:
+        fx = pd.DataFrame(columns=["date", "league", "home", "away"])
     fx["date"] = pd.to_datetime(fx["date"])
     today = pd.Timestamp.today().normalize()
     fx = fx[(fx["date"] >= today) & (fx["date"] <= today + pd.Timedelta(days=DAYS_AHEAD))]

@@ -17,7 +17,7 @@ ESPN_LEAGUES = {
     "eng.1": "EPL", "eng.2": "Championship", "esp.1": "LaLiga", "ita.1": "SerieA",
     "ger.1": "Bundesliga", "fra.1": "Ligue1", "por.1": "LigaPortugal", "pol.1": "Ekstraklasa",
 }
-DAYS_AHEAD = 7
+DAYS_AHEAD = 14
 
 
 def _american_to_decimal(ml) -> float | None:
@@ -66,9 +66,13 @@ def fetch(days: int = DAYS_AHEAD) -> pd.DataFrame:
 def main() -> None:
     path = DATA / "fixtures.csv"
     base = pd.read_csv(path) if path.exists() else pd.DataFrame()
+    today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    if not base.empty:
+        base = base[base["date"] >= today]  # football-data bywa nieaktualne (miniony weekend)
     espn = fetch()
     if espn.empty:
         print("ESPN: brak meczów.")
+        base.to_csv(path, index=False)
         return
     have = set(base["league"].unique()) if not base.empty else set()
     add = espn[~espn["league"].isin(have)]
