@@ -1,0 +1,63 @@
+name: Dane i prognozy
+
+on:
+  schedule:
+    - cron: "30 4 * * *"   # codziennie 4:30 UTC (5:30 czasu polskiego zimą)
+  workflow_dispatch:
+    inputs:
+      backtest:
+        description: "Uruchom test na historii (nauka parametrów)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalacja
+        run: pip install -r requirements.txt
+
+      - name: Pobranie danych (football-data.co.uk)
+        run: python -m src.fetch_fd
+
+      - name: Pobranie xG (Understat)
+        continue-on-error: true
+        run: python -m src.fetch_understat
+
+      - name: Test na historii i nauka (poniedziałki, brak parametrów albo ręcznie)
+        run: |
+          if [ "${{ github.event.inputs.backtest }}" = "true" ] || [ ! -f reports/params.json ] || [ "$(date -u +%u)" = "1" ]; then
+            python -m src.backtest
+          else
+            echo "Pomijam test na historii (nie poniedziałek)."
+          fi
+
+      - name: Prognozy
+        run: python -m src.predict
+
+      - name: Zapis do repozytorium
+        run: |
+          git config user.name "typy-bot"
+          git config user.email "typy-bot@users.noreply.github.com"
+          git add data reports
+          if git diff --cached --quiet; then
+            echo "Brak zmian."
+          else
+            git commit -m "Dane i prognozy $(date -u +%Y-%m-%d)"
+            git push
+          fi
