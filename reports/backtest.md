@@ -1,4 +1,4 @@
-# Test na historii – 2026-11-16
+# Test na historii – 2026-11-23
 
 Okno testowe: od 2025-11-09 (model dopasowywany co tydzień tylko na wcześniejszych meczach).
 
