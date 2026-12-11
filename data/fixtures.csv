@@ -1,13 +1,79 @@
 date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
-2026-12-08,19:45,Championship,Blackburn,Norwich,3.3,3.62,2.05,1.64,2.18,football-data
-2026-12-08,19:45,Championship,Millwall,Sheffield United,2.46,3.33,2.79,1.9,1.84,football-data
-2026-12-08,19:45,Championship,QPR,Wolves,3.19,3.43,2.16,1.78,1.97,football-data
-2026-12-08,19:45,Championship,Swansea,Bolton,1.59,4.2,4.94,1.62,2.23,football-data
-2026-12-08,19:45,Championship,West Brom,Cardiff,1.6,4.29,4.82,1.48,2.55,football-data
-2026-12-08,19:45,Championship,Wrexham,Charlton,1.74,3.61,4.66,1.97,1.77,football-data
-2026-12-08,20:00,Championship,Birmingham,Watford,1.43,4.57,6.61,1.63,2.19,football-data
-2026-12-08,20:00,Championship,West Ham,Middlesbrough,2.23,3.49,2.99,1.67,2.13,football-data
-2026-12-09,19:45,Championship,Derby,Bristol City,2.49,3.32,2.73,1.92,1.82,football-data
-2026-12-09,19:45,Championship,Lincoln,Stoke,3.08,3.24,2.3,2.05,1.72,football-data
-2026-12-09,19:45,Championship,Preston,Portsmouth,2.93,3.2,2.41,2.08,1.7,football-data
-2026-12-09,20:00,Championship,Southampton,Burnley,1.64,4.24,4.52,1.49,2.5,football-data
+2026-12-12,15:00,EPL,Fulham,Brentford,3.01,3.48,2.25,1.71,2.06,football-data
+2026-12-12,15:00,EPL,Ipswich,Newcastle,3.51,3.57,2.0,1.66,2.14,football-data
+2026-12-12,15:00,EPL,Liverpool,Leeds,1.83,3.71,3.96,1.71,2.06,football-data
+2026-12-12,17:30,EPL,Man City,Chelsea,1.59,4.43,4.77,1.41,2.76,football-data
+2026-12-13,14:00,EPL,Arsenal,Bournemouth,1.58,4.03,5.42,1.75,2.01,football-data
+2026-12-13,14:00,EPL,Brighton,Everton,1.69,3.92,4.6,1.68,2.11,football-data
+2026-12-13,14:00,EPL,Sunderland,Nott'm Forest,3.68,3.11,2.12,2.32,1.56,football-data
+2026-12-13,16:30,EPL,Coventry,Aston Villa,3.63,3.56,1.96,1.61,2.23,football-data
+2026-12-13,19:00,EPL,Crystal Palace,Man United,3.08,3.74,2.11,1.51,2.47,football-data
+2026-12-14,20:00,EPL,Hull,Tottenham,4.51,3.69,1.74,1.87,1.86,football-data
+2026-12-11,20:00,Championship,Bolton,Wrexham,2.77,3.15,2.57,2.13,1.67,football-data
+2026-12-12,12:30,Championship,Preston,Middlesbrough,6.34,4.67,1.44,1.53,2.41,football-data
+2026-12-12,12:30,Championship,QPR,Watford,1.51,4.26,5.68,1.64,2.18,football-data
+2026-12-12,12:30,Championship,Stoke,West Brom,2.78,3.17,2.53,2.1,1.69,football-data
+2026-12-12,15:00,Championship,Blackburn,Derby,2.24,3.34,3.1,1.94,1.8,football-data
+2026-12-12,15:00,Championship,Cardiff,Southampton,2.81,3.89,2.18,1.35,3.06,football-data
+2026-12-12,15:00,Championship,Charlton,Swansea,3.14,3.39,2.19,1.86,1.86,football-data
+2026-12-12,15:00,Championship,Portsmouth,Birmingham,2.9,3.23,2.39,2.06,1.71,football-data
+2026-12-12,15:00,Championship,Sheffield United,Burnley,1.83,3.69,3.99,1.73,2.03,football-data
+2026-12-12,15:00,Championship,West Ham,Bristol City,1.42,4.67,6.55,1.54,2.39,football-data
+2026-12-12,15:00,Championship,Wolves,Millwall,1.45,4.46,6.33,1.62,2.21,football-data
+2026-12-13,14:00,Championship,Lincoln,Norwich,3.35,3.63,2.01,1.73,2.03,football-data
+2026-12-11,20:00,LaLiga,Elche,Sevilla,3.85,3.51,1.92,1.86,1.87,football-data
+2026-12-12,13:00,LaLiga,Levante,Alaves,2.62,3.32,2.62,1.89,1.85,football-data
+2026-12-12,15:15,LaLiga,Villarreal,Vallecano,1.63,4.16,4.72,1.53,2.39,football-data
+2026-12-12,17:30,LaLiga,Malaga,Barcelona,16.94,10.13,1.11,1.2,4.28,football-data
+2026-12-12,20:00,LaLiga,Betis,Santander,1.42,5.15,5.94,1.26,3.64,football-data
+2026-12-13,13:00,LaLiga,Ath Madrid,Valencia,1.31,5.23,8.92,1.64,2.17,football-data
+2026-12-13,15:15,LaLiga,La Coruna,Ath Bilbao,3.26,3.36,2.15,1.91,1.82,football-data
+2026-12-13,17:30,LaLiga,Sociedad,Getafe,1.53,4.17,5.81,1.75,1.99,football-data
+2026-12-13,20:00,LaLiga,Real Madrid,Osasuna,1.12,9.04,16.13,1.27,3.54,football-data
+2026-12-14,20:00,LaLiga,Espanol,Celta,2.55,3.15,2.8,2.07,1.7,football-data
+2026-12-11,19:45,SerieA,Udinese,Frosinone,2.92,3.69,2.23,1.55,2.37,football-data
+2026-12-12,14:00,SerieA,Cagliari,Venezia,2.59,3.19,2.74,2.03,1.74,football-data
+2026-12-12,17:00,SerieA,Lecce,Sassuolo,2.55,3.4,2.64,1.76,2.0,football-data
+2026-12-12,19:45,SerieA,Como,Bologna,1.59,3.95,5.54,1.76,2.0,football-data
+2026-12-13,11:30,SerieA,Lazio,Roma,3.44,3.58,2.02,1.58,2.29,football-data
+2026-12-13,14:00,SerieA,Inter,Torino,1.23,6.56,10.11,1.37,2.96,football-data
+2026-12-13,17:00,SerieA,Parma,Fiorentina,5.45,4.15,1.56,1.7,2.09,football-data
+2026-12-13,19:45,SerieA,Napoli,Milan,2.25,3.37,3.1,1.76,1.98,football-data
+2026-12-14,17:30,SerieA,Atalanta,Genoa,1.79,3.81,4.09,1.65,2.16,football-data
+2026-12-14,19:45,SerieA,Juventus,Monza,1.41,4.73,7.09,1.68,2.11,football-data
+2026-12-11,19:30,Bundesliga,Hamburg,Schalke 04,2.22,3.48,3.03,1.7,2.08,football-data
+2026-12-12,14:30,Bundesliga,Dortmund,Augsburg,1.53,4.69,5.04,1.37,2.95,football-data
+2026-12-12,14:30,Bundesliga,FC Koln,RB Leipzig,3.54,4.04,1.86,1.37,2.98,football-data
+2026-12-12,14:30,Bundesliga,Paderborn,Elversberg,2.29,3.7,2.79,1.49,2.53,football-data
+2026-12-12,14:30,Bundesliga,Stuttgart,Union Berlin,1.38,5.19,6.61,1.36,3.01,football-data
+2026-12-12,17:30,Bundesliga,M'gladbach,Ein Frankfurt,2.88,3.84,2.18,1.36,2.97,football-data
+2026-12-13,14:30,Bundesliga,Mainz,Freiburg,2.35,3.48,2.81,1.69,2.09,football-data
+2026-12-13,16:30,Bundesliga,Hoffenheim,Bayern Munich,3.84,4.27,1.74,1.28,3.47,football-data
+2026-12-13,18:30,Bundesliga,Werder Bremen,Leverkusen,3.6,4.17,1.82,1.35,3.07,football-data
+2026-12-11,19:45,Ligue1,Auxerre,Toulouse,3.92,3.67,1.85,1.72,2.05,football-data
+2026-12-12,16:15,Ligue1,Paris SG,Paris FC,1.42,4.89,6.29,1.45,2.63,football-data
+2026-12-12,19:45,Ligue1,Angers,Strasbourg,3.74,3.69,1.89,1.64,2.18,football-data
+2026-12-12,19:45,Ligue1,Brest,Troyes,1.75,3.74,4.37,1.77,1.98,football-data
+2026-12-12,19:45,Ligue1,Le Havre,Le Mans,2.75,3.35,2.46,1.82,1.91,football-data
+2026-12-12,19:45,Ligue1,Nice,Lens,2.31,3.59,2.81,1.59,2.27,football-data
+2026-12-13,14:00,Ligue1,Lorient,Lille,2.95,3.11,2.45,2.29,1.57,football-data
+2026-12-13,16:15,Ligue1,Rennes,Monaco,2.35,3.55,2.76,1.59,2.27,football-data
+2026-12-13,19:45,Ligue1,Lyon,Marseille,2.15,3.54,3.1,1.68,2.1,football-data
+2026-12-11,20:15,LigaPortugal,Academico Viseu,Arouca,2.73,3.25,2.48,1.9,1.82,football-data
+2026-12-12,15:30,LigaPortugal,Estoril,Santa Clara,2.79,3.19,2.45,2.02,1.73,football-data
+2026-12-12,18:00,LigaPortugal,Maritimo,Rio Ave,2.06,3.32,3.43,1.97,1.76,football-data
+2026-12-12,20:30,LigaPortugal,Gil Vicente,Sp Lisbon,4.62,3.91,1.66,1.74,2.01,football-data
+2026-12-13,15:30,LigaPortugal,Casa Pia,Nacional,2.23,3.14,3.21,2.16,1.64,football-data
+2026-12-13,15:30,LigaPortugal,Moreirense,Famalicao,3.28,3.09,2.22,2.22,1.6,football-data
+2026-12-13,18:00,LigaPortugal,Guimaraes,Alverca,1.93,3.43,3.71,1.92,1.81,football-data
+2026-12-13,20:30,LigaPortugal,Porto,Estrela,1.14,7.54,15.44,1.48,2.51,football-data
+2026-12-14,20:15,LigaPortugal,Benfica,Sp Braga,1.44,4.48,6.17,1.55,2.33,football-data
+2026-12-11,17:00,Ekstraklasa,Wisla Plock,Rakow,3.38,3.5,1.95,,,football-data
+2026-12-11,19:30,Ekstraklasa,Legia,Pogon Szczecin,1.89,3.36,3.78,,,football-data
+2026-12-12,13:45,Ekstraklasa,Wieczysta Krakow,Radomiak Radom,1.8,3.8,3.58,,,football-data
+2026-12-12,16:30,Ekstraklasa,Motor Lublin,Widzew Lodz,2.01,3.54,3.2,,,football-data
+2026-12-12,19:15,Ekstraklasa,Slask Wroclaw,Gornik Zabrze,4.34,3.71,1.68,,,football-data
+2026-12-13,11:15,Ekstraklasa,Korona Kielce,Jagiellonia,2.29,3.44,2.71,,,football-data
+2026-12-13,13:45,Ekstraklasa,Cracovia,Lech Poznan,3.17,3.51,2.02,,,football-data
+2026-12-13,16:30,Ekstraklasa,GKS Katowice,Wisla,2.32,3.48,2.64,,,football-data
+2026-12-14,18:00,Ekstraklasa,Piast Gliwice,Zaglebie,2.05,3.38,3.18,,,football-data
