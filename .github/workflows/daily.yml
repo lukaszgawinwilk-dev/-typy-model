@@ -3,6 +3,7 @@ name: Dane i prognozy
 on:
   schedule:
     - cron: "30 4 * * *"   # codziennie 4:30 UTC (5:30 czasu polskiego zimą)
+    - cron: "15 18 * * *"  # zapasowo 18:15 UTC – GitHub bywa opóźniony o wiele godzin
   workflow_dispatch:
     inputs:
       backtest:
