@@ -6,9 +6,9 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2026-12-19,16:00,EPL,Manchester City,Hull City,,6.5,,,,espn
 2026-12-19,18:30,EPL,Liverpool,Tottenham Hotspur,,3.95,,,,espn
 2026-12-20,15:00,EPL,Brighton & Hove Albion,Ipswich Town,,5.5,,,,espn
-2026-12-20,15:00,EPL,Nottingham Forest,Everton,,3.4,,,,espn
-2026-12-20,15:00,EPL,Sunderland,Crystal Palace,,3.4,,,,espn
-2026-12-20,17:30,EPL,Arsenal,Manchester United,,5.25,,,,espn
+2026-12-20,15:00,EPL,Nottingham Forest,Everton,,3.35,,,,espn
+2026-12-20,15:00,EPL,Sunderland,Crystal Palace,,3.35,,,,espn
+2026-12-20,17:30,EPL,Arsenal,Manchester United,,5.5,,,,espn
 2026-12-21,21:00,EPL,Chelsea,Aston Villa,,3.8,,,,espn
 2026-12-26,13:30,EPL,Aston Villa,Leeds United,,3.4,,,,espn
 2026-12-26,16:00,EPL,Everton,Sunderland,,3.4,,,,espn
@@ -72,7 +72,7 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2026-12-19,21:00,LaLiga,Barcelona,Real Sociedad,,10.5,,,,espn
 2026-12-20,14:00,LaLiga,Rayo Vallecano,Málaga,,4.3,,,,espn
 2026-12-20,16:15,LaLiga,Celta Vigo,Atlético Madrid,,3.6,,,,espn
-2026-12-20,18:30,LaLiga,Alavés,Elche,,3.65,,,,espn
+2026-12-20,18:30,LaLiga,Alavés,Elche,,3.7,,,,espn
 2026-12-20,18:30,LaLiga,Getafe,Levante,,3.15,,,,espn
 2026-12-20,21:00,LaLiga,Deportivo,Real Madrid,,6.5,,,,espn
 2026-12-21,21:00,LaLiga,Athletic Club,Real Betis,,3.75,,,,espn
@@ -82,24 +82,24 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2026-12-19,18:00,SerieA,AC Milan,Como,,3.45,,,,espn
 2026-12-19,20:45,SerieA,AS Roma,Juventus,,3.4,,,,espn
 2026-12-20,12:30,SerieA,Fiorentina,Bologna,,3.25,,,,espn
-2026-12-20,15:00,SerieA,Torino,Cagliari,,3.1,,,,espn
+2026-12-20,15:00,SerieA,Torino,Cagliari,,3.15,,,,espn
 2026-12-20,15:00,SerieA,Venezia,Monza,,3.3,,,,espn
 2026-12-20,18:00,SerieA,Genoa,Udinese,,3.0,,,,espn
-2026-12-20,20:45,SerieA,Atalanta,Napoli,,3.7,,,,espn
+2026-12-20,20:45,SerieA,Atalanta,Napoli,,3.75,,,,espn
 2026-12-18,20:30,Bundesliga,Bayern Munich,Werder Bremen,,5.25,,,,espn
 2026-12-19,15:30,Bundesliga,Bayer Leverkusen,Eintracht Frankfurt,,5.0,,,,espn
 2026-12-19,15:30,Bundesliga,FC Augsburg,SC Paderborn 07,,4.4,,,,espn
 2026-12-19,15:30,Bundesliga,Mainz,FC Cologne,,3.75,,,,espn
 2026-12-19,15:30,Bundesliga,SV Elversberg,Hamburg SV,,3.9,,,,espn
-2026-12-19,18:30,Bundesliga,RB Leipzig,Borussia Dortmund,,4.0,,,,espn
+2026-12-19,18:30,Bundesliga,RB Leipzig,Borussia Dortmund,,3.95,,,,espn
 2026-12-20,15:30,Bundesliga,SC Freiburg,VfB Stuttgart,,3.7,,,,espn
-2026-12-20,17:30,Bundesliga,1. FC Union Berlin,TSG Hoffenheim,,4.1,,,,espn
-2026-12-20,19:30,Bundesliga,Schalke 04,Borussia Mönchengladbach,,3.6,,,,espn
+2026-12-20,17:30,Bundesliga,1. FC Union Berlin,TSG Hoffenheim,,4.2,,,,espn
+2026-12-20,19:30,Bundesliga,Schalke 04,Borussia Mönchengladbach,,3.65,,,,espn
 2026-12-19,19:00,LigaPortugal,Alverca,Gil Vicente,,3.15,,,,espn
 2026-12-19,21:30,LigaPortugal,Arouca,Casa Pia,,3.55,,,,espn
 2026-12-20,16:30,LigaPortugal,C.D. Nacional,Moreirense,,3.1,,,,espn
-2026-12-20,19:00,LigaPortugal,Estrela,Maritimo,,3.45,,,,espn
-2026-12-20,21:30,LigaPortugal,Santa Clara,Vitória de Guimaraes,,3.2,,,,espn
+2026-12-20,19:00,LigaPortugal,Estrela,Maritimo,,3.5,,,,espn
+2026-12-20,21:30,LigaPortugal,Santa Clara,Vitória de Guimaraes,,3.25,,,,espn
 2026-12-21,19:45,LigaPortugal,Rio Ave,Benfica,,8.5,,,,espn
 2026-12-21,21:45,LigaPortugal,FC Famalicao,FC Porto,,4.3,,,,espn
 2026-12-22,19:45,LigaPortugal,Braga,Académico de Viseu,,4.8,,,,espn
