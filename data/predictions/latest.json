@@ -1,45 +1,8 @@
 {
- "generated": "2026-12-16T16:35+01:00",
+ "generated": "2026-12-17T01:00+01:00",
  "threshold": 0.7,
- "n": 2,
+ "n": 1,
  "matches": [
-  {
-   "date": "2026-12-16",
-   "time": "19:00",
-   "league": "Ekstraklasa",
-   "home": "Jagiellonia",
-   "away": "Pogon Szczecin",
-   "lambda": [
-    1.702,
-    1.281
-   ],
-   "probs": {
-    "1": 0.4636,
-    "X": 0.2571,
-    "2": 0.2793,
-    "1X": 0.7173,
-    "X2": 0.5335,
-    "12": 0.7394,
-    "Over_1.5": 0.7732,
-    "Over_2.5": 0.5782,
-    "Over_3.5": 0.349,
-    "Under_1.5": 0.1921,
-    "Under_2.5": 0.427,
-    "Under_3.5": 0.6631,
-    "H_over_0.5": 0.8163,
-    "A_over_0.5": 0.7264,
-    "H_over_1.5": 0.5046,
-    "A_over_1.5": 0.3665
-   },
-   "best": {
-    "market": "Over_1.5",
-    "prob": 0.7732,
-    "odds": 1.22,
-    "oddsEstimated": true
-   },
-   "expected_stats": {},
-   "stat_tips": []
-  },
   {
    "date": "2026-12-17",
    "time": "19:00",
