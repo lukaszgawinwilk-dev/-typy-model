@@ -1,1893 +1,8 @@
 {
- "generated": "2026-12-19T22:14+01:00",
+ "generated": "2026-12-20T11:21+01:00",
  "threshold": 0.7,
- "n": 142,
+ "n": 130,
  "matches": [
-  {
-   "date": "2026-12-19",
-   "time": "12:30",
-   "league": "Championship",
-   "home": "Birmingham",
-   "away": "West Ham",
-   "lambda": [
-    1.652,
-    1.514
-   ],
-   "probs": {
-    "1": 0.333,
-    "X": 0.2689,
-    "2": 0.3982,
-    "1X": 0.6109,
-    "X2": 0.6777,
-    "12": 0.7277,
-    "Over_1.5": 0.792,
-    "Over_2.5": 0.5542,
-    "Over_3.5": 0.3899,
-    "Under_1.5": 0.1733,
-    "Under_2.5": 0.4654,
-    "Under_3.5": 0.6259,
-    "H_over_0.5": 0.8069,
-    "A_over_0.5": 0.7936,
-    "H_over_1.5": 0.4916,
-    "A_over_1.5": 0.447
-   },
-   "best": {
-    "market": "12",
-    "prob": 0.7277,
-    "odds": 1.3,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 11.96,
-     "away": 16.51
-    },
-    "sot": {
-     "home": 4.22,
-     "away": 5.38
-    },
-    "cards": {
-     "home": 1.62,
-     "away": 2.1
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "shots",
-     "team": "Birmingham",
-     "line": 8.5,
-     "prob": 0.7964
-    },
-    {
-     "stat": "sot",
-     "team": "Birmingham",
-     "line": 2.5,
-     "prob": 0.7532
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "12:30",
-   "league": "Championship",
-   "home": "Bristol City",
-   "away": "Cardiff",
-   "lambda": [
-    1.664,
-    1.489
-   ],
-   "probs": {
-    "1": 0.3555,
-    "X": 0.255,
-    "2": 0.3894,
-    "1X": 0.6196,
-    "X2": 0.6536,
-    "12": 0.7415,
-    "Over_1.5": 0.7902,
-    "Over_2.5": 0.6335,
-    "Over_3.5": 0.387,
-    "Under_1.5": 0.1751,
-    "Under_2.5": 0.3823,
-    "Under_3.5": 0.6289,
-    "H_over_0.5": 0.8091,
-    "A_over_0.5": 0.788,
-    "H_over_1.5": 0.4953,
-    "A_over_1.5": 0.4386
-   },
-   "best": {
-    "market": "A_over_0.5",
-    "prob": 0.788,
-    "odds": 1.2,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 15.24,
-     "away": 14.31
-    },
-    "sot": {
-     "home": 4.97,
-     "away": 4.02
-    },
-    "cards": {
-     "home": 2.27,
-     "away": 1.58
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Bristol City",
-     "line": 2.5,
-     "prob": 0.8372
-    },
-    {
-     "stat": "sot",
-     "team": "Cardiff",
-     "line": 2.5,
-     "prob": 0.7256
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "12:30",
-   "league": "Championship",
-   "home": "Millwall",
-   "away": "Charlton",
-   "lambda": [
-    1.499,
-    0.839
-   ],
-   "probs": {
-    "1": 0.5077,
-    "X": 0.2523,
-    "2": 0.2277,
-    "1X": 0.7653,
-    "X2": 0.48,
-    "12": 0.7443,
-    "Over_1.5": 0.6928,
-    "Over_2.5": 0.553,
-    "Over_3.5": 0.2086,
-    "Under_1.5": 0.3193,
-    "Under_2.5": 0.4667,
-    "Under_3.5": 0.7801,
-    "H_over_0.5": 0.7902,
-    "A_over_0.5": 0.6188,
-    "H_over_1.5": 0.4419,
-    "A_over_1.5": 0.2055
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7801,
-    "odds": 1.21,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 16.41,
-     "away": 9.8
-    },
-    "sot": {
-     "home": 5.67,
-     "away": 3.42
-    },
-    "cards": {
-     "home": 2.55,
-     "away": 2.78
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Charlton",
-     "line": 1.5,
-     "prob": 0.8176
-    },
-    {
-     "stat": "shots",
-     "team": "Charlton",
-     "line": 6.5,
-     "prob": 0.8108
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "12:30",
-   "league": "Championship",
-   "home": "Swansea",
-   "away": "Preston",
-   "lambda": [
-    1.788,
-    0.955
-   ],
-   "probs": {
-    "1": 0.6018,
-    "X": 0.2196,
-    "2": 0.1689,
-    "1X": 0.8594,
-    "X2": 0.3885,
-    "12": 0.7734,
-    "Over_1.5": 0.7502,
-    "Over_2.5": 0.5669,
-    "Over_3.5": 0.2955,
-    "Under_1.5": 0.2385,
-    "Under_2.5": 0.4383,
-    "Under_3.5": 0.7068,
-    "H_over_0.5": 0.8314,
-    "A_over_0.5": 0.6498,
-    "H_over_1.5": 0.5309,
-    "A_over_1.5": 0.2476
-   },
-   "best": {
-    "market": "12",
-    "prob": 0.7734,
-    "odds": 1.22,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 17.84,
-     "away": 11.34
-    },
-    "sot": {
-     "home": 5.37,
-     "away": 2.94
-    },
-    "cards": {
-     "home": 1.51,
-     "away": 2.15
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Preston",
-     "line": 0.5,
-     "prob": 0.9236
-    },
-    {
-     "stat": "shots",
-     "team": "Preston",
-     "line": 8.5,
-     "prob": 0.7509
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "12:30",
-   "league": "Championship",
-   "home": "Watford",
-   "away": "Bolton",
-   "lambda": [
-    1.49,
-    1.613
-   ],
-   "probs": {
-    "1": 0.4021,
-    "X": 0.2692,
-    "2": 0.3287,
-    "1X": 0.682,
-    "X2": 0.5736,
-    "12": 0.7274,
-    "Over_1.5": 0.7833,
-    "Over_2.5": 0.5569,
-    "Over_3.5": 0.3757,
-    "Under_1.5": 0.182,
-    "Under_2.5": 0.4628,
-    "Under_3.5": 0.6401,
-    "H_over_0.5": 0.7881,
-    "A_over_0.5": 0.7992,
-    "H_over_1.5": 0.4388,
-    "A_over_1.5": 0.4791
-   },
-   "best": {
-    "market": "H_over_0.5",
-    "prob": 0.7881,
-    "odds": 1.2,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 12.85,
-     "away": 15.34
-    },
-    "sot": {
-     "home": 3.72,
-     "away": 4.72
-    },
-    "cards": {
-     "home": 1.74,
-     "away": 1.96
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Watford",
-     "line": 1.5,
-     "prob": 0.8508
-    },
-    {
-     "stat": "sot",
-     "team": "Bolton",
-     "line": 2.5,
-     "prob": 0.8124
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "12:30",
-   "league": "EPL",
-   "home": "Brentford",
-   "away": "Newcastle",
-   "lambda": [
-    1.848,
-    1.131
-   ],
-   "probs": {
-    "1": 0.4978,
-    "X": 0.2505,
-    "2": 0.2517,
-    "1X": 0.7449,
-    "X2": 0.4993,
-    "12": 0.7461,
-    "Over_1.5": 0.7741,
-    "Over_2.5": 0.591,
-    "Over_3.5": 0.3481,
-    "Under_1.5": 0.1913,
-    "Under_2.5": 0.4142,
-    "Under_3.5": 0.6641,
-    "H_over_0.5": 0.841,
-    "A_over_0.5": 0.6974,
-    "H_over_1.5": 0.602,
-    "A_over_1.5": 0.3124
-   },
-   "best": {
-    "market": "Over_1.5",
-    "prob": 0.7741,
-    "odds": 1.22,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 15.22,
-     "away": 12.58
-    },
-    "sot": {
-     "home": 4.84,
-     "away": 3.8
-    },
-    "cards": {
-     "home": 1.8,
-     "away": 2.11
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Newcastle",
-     "line": 1.5,
-     "prob": 0.8586
-    },
-    {
-     "stat": "sot",
-     "team": "Brentford",
-     "line": 2.5,
-     "prob": 0.8247
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "13:00",
-   "league": "LaLiga",
-   "home": "Sevilla",
-   "away": "Santander",
-   "lambda": [
-    2.445,
-    1.442
-   ],
-   "probs": {
-    "1": 0.6034,
-    "X": 0.2071,
-    "2": 0.1797,
-    "1X": 0.8485,
-    "X2": 0.3868,
-    "12": 0.786,
-    "Over_1.5": 0.8287,
-    "Over_2.5": 0.6651,
-    "Over_3.5": 0.5637,
-    "Under_1.5": 0.098,
-    "Under_2.5": 0.3471,
-    "Under_3.5": 0.456,
-    "H_over_0.5": 0.9332,
-    "A_over_0.5": 0.777,
-    "H_over_1.5": 0.7052,
-    "A_over_1.5": 0.4225
-   },
-   "best": {
-    "market": "12",
-    "prob": 0.786,
-    "odds": 1.2,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 18.93,
-     "away": 9.94
-    },
-    "sot": {
-     "home": 6.33,
-     "away": 3.49
-    },
-    "cards": {
-     "home": 3.01,
-     "away": 2.51
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Santander",
-     "line": 1.5,
-     "prob": 0.8259
-    },
-    {
-     "stat": "shots",
-     "team": "Santander",
-     "line": 6.5,
-     "prob": 0.8207
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "14:00",
-   "league": "SerieA",
-   "home": "Sassuolo",
-   "away": "Parma",
-   "lambda": [
-    1.36,
-    1.062
-   ],
-   "probs": {
-    "1": 0.4914,
-    "X": 0.264,
-    "2": 0.2445,
-    "1X": 0.7485,
-    "X2": 0.5057,
-    "12": 0.7326,
-    "Over_1.5": 0.7104,
-    "Over_2.5": 0.5253,
-    "Over_3.5": 0.226,
-    "Under_1.5": 0.3018,
-    "Under_2.5": 0.4944,
-    "Under_3.5": 0.7627,
-    "H_over_0.5": 0.7474,
-    "A_over_0.5": 0.6744,
-    "H_over_1.5": 0.3942,
-    "A_over_1.5": 0.2872
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7627,
-    "odds": 1.24,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 17.22,
-     "away": 9.55
-    },
-    "sot": {
-     "home": 5.11,
-     "away": 3.57
-    },
-    "cards": {
-     "home": 1.41,
-     "away": 1.5
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Parma",
-     "line": 1.5,
-     "prob": 0.8349
-    },
-    {
-     "stat": "shots",
-     "team": "Parma",
-     "line": 6.5,
-     "prob": 0.7922
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "14:30",
-   "league": "Bundesliga",
-   "home": "Augsburg",
-   "away": "Paderborn",
-   "lambda": [
-    1.526,
-    1.243
-   ],
-   "probs": {
-    "1": 0.5633,
-    "X": 0.2124,
-    "2": 0.2081,
-    "1X": 0.7849,
-    "X2": 0.4205,
-    "12": 0.7807,
-    "Over_1.5": 0.7619,
-    "Over_2.5": 0.7081,
-    "Over_3.5": 0.3011,
-    "Under_1.5": 0.2268,
-    "Under_2.5": 0.3041,
-    "Under_3.5": 0.7111,
-    "H_over_0.5": 0.796,
-    "A_over_0.5": 0.7156,
-    "H_over_1.5": 0.4507,
-    "A_over_1.5": 0.3528
-   },
-   "best": {
-    "market": "1X",
-    "prob": 0.7849,
-    "odds": 1.2,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 18.83,
-     "away": 13.48
-    },
-    "sot": {
-     "home": 8.13,
-     "away": 3.14
-    },
-    "cards": {
-     "home": 1.51,
-     "away": 1.59
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Paderborn",
-     "line": 1.5,
-     "prob": 0.7808
-    },
-    {
-     "stat": "shots",
-     "team": "Paderborn",
-     "line": 10.5,
-     "prob": 0.7423
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "14:30",
-   "league": "Bundesliga",
-   "home": "Elversberg",
-   "away": "Hamburg",
-   "lambda": [
-    2.583,
-    1.308
-   ],
-   "probs": {
-    "1": 0.5238,
-    "X": 0.2334,
-    "2": 0.2305,
-    "1X": 0.7626,
-    "X2": 0.4639,
-    "12": 0.7597,
-    "Over_1.5": 0.8324,
-    "Over_2.5": 0.6389,
-    "Over_3.5": 0.5646,
-    "Under_1.5": 0.0943,
-    "Under_2.5": 0.3769,
-    "Under_3.5": 0.4551,
-    "H_over_0.5": 0.9444,
-    "A_over_0.5": 0.7337,
-    "H_over_1.5": 0.7335,
-    "A_over_1.5": 0.3759
-   },
-   "best": {
-    "market": "1X",
-    "prob": 0.7626,
-    "odds": 1.24,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 15.9,
-     "away": 17.26
-    },
-    "sot": {
-     "home": 6.41,
-     "away": 3.72
-    },
-    "cards": {
-     "home": 2.5,
-     "away": 2.47
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Hamburg",
-     "line": 1.5,
-     "prob": 0.8508
-    },
-    {
-     "stat": "shots",
-     "team": "Elversberg",
-     "line": 12.5,
-     "prob": 0.7554
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "14:30",
-   "league": "Bundesliga",
-   "home": "Leverkusen",
-   "away": "Ein Frankfurt",
-   "lambda": [
-    2.482,
-    1.235
-   ],
-   "probs": {
-    "1": 0.6351,
-    "X": 0.1788,
-    "2": 0.1764,
-    "1X": 0.8519,
-    "X2": 0.3552,
-    "12": 0.8495,
-    "Over_1.5": 0.814,
-    "Over_2.5": 0.758,
-    "Over_3.5": 0.529,
-    "Under_1.5": 0.1086,
-    "Under_2.5": 0.2306,
-    "Under_3.5": 0.4907,
-    "H_over_0.5": 0.9363,
-    "A_over_0.5": 0.7133,
-    "H_over_1.5": 0.713,
-    "A_over_1.5": 0.3501
-   },
-   "best": {
-    "market": "Over_2.5",
-    "prob": 0.758,
-    "odds": 1.22,
-    "oddsEstimated": false
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 22.84,
-     "away": 13.3
-    },
-    "sot": {
-     "home": 8.15,
-     "away": 4.6
-    },
-    "cards": {
-     "home": 1.64,
-     "away": 2.07
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Ein Frankfurt",
-     "line": 2.5,
-     "prob": 0.7994
-    },
-    {
-     "stat": "shots",
-     "team": "Ein Frankfurt",
-     "line": 10.5,
-     "prob": 0.7288
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "14:30",
-   "league": "Bundesliga",
-   "home": "Mainz",
-   "away": "FC Koln",
-   "lambda": [
-    1.715,
-    1.154
-   ],
-   "probs": {
-    "1": 0.4755,
-    "X": 0.2498,
-    "2": 0.2747,
-    "1X": 0.7219,
-    "X2": 0.5216,
-    "12": 0.7433,
-    "Over_1.5": 0.7782,
-    "Over_2.5": 0.623,
-    "Over_3.5": 0.3234,
-    "Under_1.5": 0.2104,
-    "Under_2.5": 0.3929,
-    "Under_3.5": 0.6887,
-    "H_over_0.5": 0.8186,
-    "A_over_0.5": 0.7047,
-    "H_over_1.5": 0.5086,
-    "A_over_1.5": 0.3207
-   },
-   "best": {
-    "market": "Over_1.5",
-    "prob": 0.7782,
-    "odds": 1.21,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 16.07,
-     "away": 12.61
-    },
-    "sot": {
-     "home": 5.04,
-     "away": 5.04
-    },
-    "cards": {
-     "home": 1.91,
-     "away": 1.77
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "shots",
-     "team": "FC Koln",
-     "line": 9.5,
-     "prob": 0.7611
-    },
-    {
-     "stat": "sot",
-     "team": "Mainz",
-     "line": 3.5,
-     "prob": 0.7033
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "league": "Championship",
-   "home": "Burnley",
-   "away": "Stoke",
-   "lambda": [
-    1.35,
-    1.153
-   ],
-   "probs": {
-    "1": 0.3735,
-    "X": 0.2754,
-    "2": 0.351,
-    "1X": 0.658,
-    "X2": 0.6356,
-    "12": 0.7211,
-    "Over_1.5": 0.7183,
-    "Over_2.5": 0.5236,
-    "Over_3.5": 0.2429,
-    "Under_1.5": 0.284,
-    "Under_2.5": 0.496,
-    "Under_3.5": 0.7457,
-    "H_over_0.5": 0.7448,
-    "A_over_0.5": 0.7042,
-    "H_over_1.5": 0.3907,
-    "A_over_1.5": 0.3202
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7457,
-    "odds": 1.27,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 15.98,
-     "away": 11.88
-    },
-    "sot": {
-     "home": 4.4,
-     "away": 3.91
-    },
-    "cards": {
-     "home": 1.96,
-     "away": 2.38
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Stoke",
-     "line": 1.5,
-     "prob": 0.8688
-    },
-    {
-     "stat": "shots",
-     "team": "Stoke",
-     "line": 8.5,
-     "prob": 0.7909
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "league": "Championship",
-   "home": "Derby",
-   "away": "Lincoln",
-   "lambda": [
-    1.655,
-    0.939
-   ],
-   "probs": {
-    "1": 0.4082,
-    "X": 0.2833,
-    "2": 0.3085,
-    "1X": 0.7022,
-    "X2": 0.5674,
-    "12": 0.7133,
-    "Over_1.5": 0.7364,
-    "Over_2.5": 0.4628,
-    "Over_3.5": 0.2628,
-    "Under_1.5": 0.2659,
-    "Under_2.5": 0.5569,
-    "Under_3.5": 0.7395,
-    "H_over_0.5": 0.8075,
-    "A_over_0.5": 0.6438,
-    "H_over_1.5": 0.4927,
-    "A_over_1.5": 0.2419
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7395,
-    "odds": 1.28,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 15.69,
-     "away": 12.82
-    },
-    "sot": {
-     "home": 4.49,
-     "away": 3.78
-    },
-    "cards": {
-     "home": 2.36,
-     "away": 2.37
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Lincoln",
-     "line": 1.5,
-     "prob": 0.8567
-    },
-    {
-     "stat": "sot",
-     "team": "Derby",
-     "line": 2.5,
-     "prob": 0.7868
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "league": "Championship",
-   "home": "Middlesbrough",
-   "away": "Portsmouth",
-   "lambda": [
-    1.748,
-    0.824
-   ],
-   "probs": {
-    "1": 0.7076,
-    "X": 0.203,
-    "2": 0.1347,
-    "1X": 0.8664,
-    "X2": 0.3377,
-    "12": 0.7901,
-    "Over_1.5": 0.7319,
-    "Over_2.5": 0.5672,
-    "Over_3.5": 0.2579,
-    "Under_1.5": 0.2704,
-    "Under_2.5": 0.4524,
-    "Under_3.5": 0.7444,
-    "H_over_0.5": 0.8245,
-    "A_over_0.5": 0.6118,
-    "H_over_1.5": 0.5188,
-    "A_over_1.5": 0.1997
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7444,
-    "odds": 1.27,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 14.7,
-     "away": 9.48
-    },
-    "sot": {
-     "home": 4.32,
-     "away": 2.45
-    },
-    "cards": {
-     "home": 1.9,
-     "away": 1.52
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Portsmouth",
-     "line": 0.5,
-     "prob": 0.8827
-    },
-    {
-     "stat": "shots",
-     "team": "Portsmouth",
-     "line": 6.5,
-     "prob": 0.7868
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "league": "Championship",
-   "home": "Norwich",
-   "away": "Wolves",
-   "lambda": [
-    1.324,
-    1.552
-   ],
-   "probs": {
-    "1": 0.3052,
-    "X": 0.2684,
-    "2": 0.4264,
-    "1X": 0.5492,
-    "X2": 0.7055,
-    "12": 0.7282,
-    "Over_1.5": 0.7729,
-    "Over_2.5": 0.5595,
-    "Over_3.5": 0.3252,
-    "Under_1.5": 0.2158,
-    "Under_2.5": 0.4601,
-    "Under_3.5": 0.687,
-    "H_over_0.5": 0.7381,
-    "A_over_0.5": 0.8018,
-    "H_over_1.5": 0.3817,
-    "A_over_1.5": 0.4596
-   },
-   "best": {
-    "market": "Over_1.5",
-    "prob": 0.7729,
-    "odds": 1.22,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 11.94,
-     "away": 13.59
-    },
-    "sot": {
-     "home": 3.95,
-     "away": 3.8
-    },
-    "cards": {
-     "home": 2.12,
-     "away": 1.4
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Norwich",
-     "line": 1.5,
-     "prob": 0.8724
-    },
-    {
-     "stat": "sot",
-     "team": "Wolves",
-     "line": 1.5,
-     "prob": 0.8586
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "league": "Championship",
-   "home": "Southampton",
-   "away": "Blackburn",
-   "lambda": [
-    1.972,
-    0.902
-   ],
-   "probs": {
-    "1": 0.5591,
-    "X": 0.2265,
-    "2": 0.1982,
-    "1X": 0.83,
-    "X2": 0.4247,
-    "12": 0.7666,
-    "Over_1.5": 0.7721,
-    "Over_2.5": 0.6209,
-    "Over_3.5": 0.3245,
-    "Under_1.5": 0.2166,
-    "Under_2.5": 0.3949,
-    "Under_3.5": 0.6876,
-    "H_over_0.5": 0.8611,
-    "A_over_0.5": 0.6449,
-    "H_over_1.5": 0.6371,
-    "A_over_1.5": 0.2282
-   },
-   "best": {
-    "market": "Over_1.5",
-    "prob": 0.7721,
-    "odds": 1.22,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 17.24,
-     "away": 11.51
-    },
-    "sot": {
-     "home": 4.86,
-     "away": 3.11
-    },
-    "cards": {
-     "home": 2.06,
-     "away": 2.77
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Southampton",
-     "line": 2.5,
-     "prob": 0.8266
-    },
-    {
-     "stat": "sot",
-     "team": "Blackburn",
-     "line": 1.5,
-     "prob": 0.7765
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "league": "Championship",
-   "home": "Wrexham",
-   "away": "QPR",
-   "lambda": [
-    1.512,
-    1.074
-   ],
-   "probs": {
-    "1": 0.41,
-    "X": 0.2885,
-    "2": 0.3015,
-    "1X": 0.7092,
-    "X2": 0.5657,
-    "12": 0.7081,
-    "Over_1.5": 0.7349,
-    "Over_2.5": 0.4368,
-    "Over_3.5": 0.261,
-    "Under_1.5": 0.2674,
-    "Under_2.5": 0.5683,
-    "Under_3.5": 0.7413,
-    "H_over_0.5": 0.793,
-    "A_over_0.5": 0.6785,
-    "H_over_1.5": 0.4461,
-    "A_over_1.5": 0.2916
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7413,
-    "odds": 1.27,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 10.87,
-     "away": 13.33
-    },
-    "sot": {
-     "home": 3.66,
-     "away": 3.77
-    },
-    "cards": {
-     "home": 1.39,
-     "away": 2.17
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "QPR",
-     "line": 1.5,
-     "prob": 0.8557
-    },
-    {
-     "stat": "sot",
-     "team": "Wrexham",
-     "line": 1.5,
-     "prob": 0.8446
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "league": "EPL",
-   "home": "Bournemouth",
-   "away": "Coventry",
-   "lambda": [
-    2.672,
-    0.967
-   ],
-   "probs": {
-    "1": 0.7417,
-    "X": 0.1823,
-    "2": 0.1214,
-    "1X": 0.8797,
-    "X2": 0.3037,
-    "12": 0.846,
-    "Over_1.5": 0.8076,
-    "Over_2.5": 0.6583,
-    "Over_3.5": 0.4928,
-    "Under_1.5": 0.1149,
-    "Under_2.5": 0.3575,
-    "Under_3.5": 0.5268,
-    "H_over_0.5": 0.9508,
-    "A_over_0.5": 0.6543,
-    "H_over_1.5": 0.7502,
-    "A_over_1.5": 0.252
-   },
-   "best": {
-    "market": "H_over_1.5",
-    "prob": 0.7502,
-    "odds": 1.26,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 19.99,
-     "away": 9.89
-    },
-    "sot": {
-     "home": 6.12,
-     "away": 2.56
-    },
-    "cards": {
-     "home": 1.49,
-     "away": 1.6
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Coventry",
-     "line": 0.5,
-     "prob": 0.8934
-    },
-    {
-     "stat": "shots",
-     "team": "Coventry",
-     "line": 6.5,
-     "prob": 0.8172
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "league": "EPL",
-   "home": "Leeds",
-   "away": "Fulham",
-   "lambda": [
-    1.315,
-    0.82
-   ],
-   "probs": {
-    "1": 0.4942,
-    "X": 0.2772,
-    "2": 0.2163,
-    "1X": 0.7768,
-    "X2": 0.4935,
-    "12": 0.7194,
-    "Over_1.5": 0.6585,
-    "Over_2.5": 0.443,
-    "Over_3.5": 0.1681,
-    "Under_1.5": 0.3573,
-    "Under_2.5": 0.5622,
-    "Under_3.5": 0.7972,
-    "H_over_0.5": 0.7357,
-    "A_over_0.5": 0.6104,
-    "H_over_1.5": 0.3786,
-    "A_over_1.5": 0.1985
-   },
-   "best": {
-    "market": "1X",
-    "prob": 0.7768,
-    "odds": 1.21,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 14.05,
-     "away": 10.84
-    },
-    "sot": {
-     "home": 3.91,
-     "away": 3.54
-    },
-    "cards": {
-     "home": 0.95,
-     "away": 1.98
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Leeds",
-     "line": 1.5,
-     "prob": 0.8688
-    },
-    {
-     "stat": "sot",
-     "team": "Fulham",
-     "line": 1.5,
-     "prob": 0.8316
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "league": "EPL",
-   "home": "Man City",
-   "away": "Hull",
-   "lambda": [
-    1.426,
-    0.979
-   ],
-   "probs": {
-    "1": 0.7132,
-    "X": 0.1897,
-    "2": 0.1425,
-    "1X": 0.8587,
-    "X2": 0.3321,
-    "12": 0.8386,
-    "Over_1.5": 0.708,
-    "Over_2.5": 0.6174,
-    "Over_3.5": 0.2223,
-    "Under_1.5": 0.2943,
-    "Under_2.5": 0.3984,
-    "Under_3.5": 0.7664,
-    "H_over_0.5": 0.7733,
-    "A_over_0.5": 0.6589,
-    "H_over_1.5": 0.4171,
-    "A_over_1.5": 0.2564
-   },
-   "best": {
-    "market": "H_over_0.5",
-    "prob": 0.7733,
-    "odds": 1.22,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 15.81,
-     "away": 8.75
-    },
-    "sot": {
-     "home": 5.74,
-     "away": 3.24
-    },
-    "cards": {
-     "home": 0.88,
-     "away": 2.74
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "shots",
-     "team": "Hull",
-     "line": 5.5,
-     "prob": 0.8228
-    },
-    {
-     "stat": "sot",
-     "team": "Hull",
-     "line": 1.5,
-     "prob": 0.7946
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:15",
-   "league": "LaLiga",
-   "home": "Valencia",
-   "away": "Espanol",
-   "lambda": [
-    1.306,
-    0.97
-   ],
-   "probs": {
-    "1": 0.436,
-    "X": 0.2858,
-    "2": 0.2782,
-    "1X": 0.7184,
-    "X2": 0.5396,
-    "12": 0.7108,
-    "Over_1.5": 0.6797,
-    "Over_2.5": 0.4536,
-    "Over_3.5": 0.1958,
-    "Under_1.5": 0.3324,
-    "Under_2.5": 0.566,
-    "Under_3.5": 0.7696,
-    "H_over_0.5": 0.7332,
-    "A_over_0.5": 0.6556,
-    "H_over_1.5": 0.3753,
-    "A_over_1.5": 0.2532
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7696,
-    "odds": 1.23,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 14.82,
-     "away": 12.37
-    },
-    "sot": {
-     "home": 4.44,
-     "away": 4.36
-    },
-    "cards": {
-     "home": 3.28,
-     "away": 2.98
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Valencia",
-     "line": 2.5,
-     "prob": 0.7809
-    },
-    {
-     "stat": "sot",
-     "team": "Espanol",
-     "line": 2.5,
-     "prob": 0.7711
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "17:00",
-   "league": "SerieA",
-   "home": "Milan",
-   "away": "Como",
-   "lambda": [
-    1.34,
-    1.226
-   ],
-   "probs": {
-    "1": 0.375,
-    "X": 0.2707,
-    "2": 0.3543,
-    "1X": 0.6548,
-    "X2": 0.6341,
-    "12": 0.7259,
-    "Over_1.5": 0.73,
-    "Over_2.5": 0.548,
-    "Over_3.5": 0.2566,
-    "Under_1.5": 0.2723,
-    "Under_2.5": 0.4716,
-    "Under_3.5": 0.7457,
-    "H_over_0.5": 0.7422,
-    "A_over_0.5": 0.7106,
-    "H_over_1.5": 0.3873,
-    "A_over_1.5": 0.3467
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7457,
-    "odds": 1.27,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 12.64,
-     "away": 15.17
-    },
-    "sot": {
-     "home": 3.99,
-     "away": 5.61
-    },
-    "cards": {
-     "home": 1.62,
-     "away": 1.41
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Milan",
-     "line": 1.5,
-     "prob": 0.8758
-    },
-    {
-     "stat": "sot",
-     "team": "Como",
-     "line": 3.5,
-     "prob": 0.7725
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "17:30",
-   "league": "Bundesliga",
-   "home": "RB Leipzig",
-   "away": "Dortmund",
-   "lambda": [
-    1.629,
-    1.586
-   ],
-   "probs": {
-    "1": 0.474,
-    "X": 0.2277,
-    "2": 0.2983,
-    "1X": 0.6983,
-    "X2": 0.5232,
-    "12": 0.7653,
-    "Over_1.5": 0.8045,
-    "Over_2.5": 0.7227,
-    "Over_3.5": 0.4007,
-    "Under_1.5": 0.1608,
-    "Under_2.5": 0.2796,
-    "Under_3.5": 0.6045,
-    "H_over_0.5": 0.8024,
-    "A_over_0.5": 0.8087,
-    "H_over_1.5": 0.4843,
-    "A_over_1.5": 0.4704
-   },
-   "best": {
-    "market": "12",
-    "prob": 0.7653,
-    "odds": 1.23,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 15.96,
-     "away": 10.72
-    },
-    "sot": {
-     "home": 5.41,
-     "away": 3.81
-    },
-    "cards": {
-     "home": 1.71,
-     "away": 1.71
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Dortmund",
-     "line": 1.5,
-     "prob": 0.8596
-    },
-    {
-     "stat": "shots",
-     "team": "Dortmund",
-     "line": 7.5,
-     "prob": 0.7915
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "17:30",
-   "league": "EPL",
-   "home": "Liverpool",
-   "away": "Tottenham",
-   "lambda": [
-    1.818,
-    0.959
-   ],
-   "probs": {
-    "1": 0.5146,
-    "X": 0.2489,
-    "2": 0.2242,
-    "1X": 0.7688,
-    "X2": 0.4731,
-    "12": 0.7442,
-    "Over_1.5": 0.765,
-    "Over_2.5": 0.57,
-    "Over_3.5": 0.3031,
-    "Under_1.5": 0.2237,
-    "Under_2.5": 0.4352,
-    "Under_3.5": 0.7091,
-    "H_over_0.5": 0.8363,
-    "A_over_0.5": 0.6516,
-    "H_over_1.5": 0.5398,
-    "A_over_1.5": 0.2493
-   },
-   "best": {
-    "market": "1X",
-    "prob": 0.7688,
-    "odds": 1.23,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 14.24,
-     "away": 11.25
-    },
-    "sot": {
-     "home": 4.22,
-     "away": 2.77
-    },
-    "cards": {
-     "home": 2.87,
-     "away": 2.58
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Tottenham",
-     "line": 0.5,
-     "prob": 0.9113
-    },
-    {
-     "stat": "sot",
-     "team": "Liverpool",
-     "line": 2.5,
-     "prob": 0.7532
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "17:30",
-   "league": "LaLiga",
-   "home": "Osasuna",
-   "away": "Villarreal",
-   "lambda": [
-    1.25,
-    1.63
-   ],
-   "probs": {
-    "1": 0.3035,
-    "X": 0.2664,
-    "2": 0.4301,
-    "1X": 0.5455,
-    "X2": 0.7072,
-    "12": 0.7302,
-    "Over_1.5": 0.7745,
-    "Over_2.5": 0.5634,
-    "Over_3.5": 0.326,
-    "Under_1.5": 0.2142,
-    "Under_2.5": 0.4562,
-    "Under_3.5": 0.6861,
-    "H_over_0.5": 0.7176,
-    "A_over_0.5": 0.8028,
-    "H_over_1.5": 0.3554,
-    "A_over_1.5": 0.4849
-   },
-   "best": {
-    "market": "Over_1.5",
-    "prob": 0.7745,
-    "odds": 1.22,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 14.64,
-     "away": 11.2
-    },
-    "sot": {
-     "home": 4.48,
-     "away": 2.89
-    },
-    "cards": {
-     "home": 3.3,
-     "away": 2.5
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Villarreal",
-     "line": 0.5,
-     "prob": 0.9201
-    },
-    {
-     "stat": "sot",
-     "team": "Osasuna",
-     "line": 2.5,
-     "prob": 0.7856
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "18:00",
-   "league": "LigaPortugal",
-   "home": "Alverca",
-   "away": "Gil Vicente",
-   "lambda": [
-    1.215,
-    1.125
-   ],
-   "probs": {
-    "1": 0.3718,
-    "X": 0.2873,
-    "2": 0.3409,
-    "1X": 0.6698,
-    "X2": 0.6373,
-    "12": 0.7092,
-    "Over_1.5": 0.6827,
-    "Over_2.5": 0.4362,
-    "Over_3.5": 0.2087,
-    "Under_1.5": 0.3294,
-    "Under_2.5": 0.5689,
-    "Under_3.5": 0.7799,
-    "H_over_0.5": 0.7073,
-    "A_over_0.5": 0.6952,
-    "H_over_1.5": 0.3427,
-    "A_over_1.5": 0.31
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7799,
-    "odds": 1.21,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 11.07,
-     "away": 12.78
-    },
-    "sot": {
-     "home": 2.88,
-     "away": 3.24
-    },
-    "cards": {
-     "home": 1.99,
-     "away": 2.48
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Alverca",
-     "line": 0.5,
-     "prob": 0.9194
-    },
-    {
-     "stat": "sot",
-     "team": "Gil Vicente",
-     "line": 1.5,
-     "prob": 0.7946
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "19:45",
-   "league": "SerieA",
-   "home": "Roma",
-   "away": "Juventus",
-   "lambda": [
-    1.356,
-    1.034
-   ],
-   "probs": {
-    "1": 0.484,
-    "X": 0.267,
-    "2": 0.249,
-    "1X": 0.7441,
-    "X2": 0.5131,
-    "12": 0.7296,
-    "Over_1.5": 0.7033,
-    "Over_2.5": 0.5621,
-    "Over_3.5": 0.2191,
-    "Under_1.5": 0.3089,
-    "Under_2.5": 0.4575,
-    "Under_3.5": 0.7696,
-    "H_over_0.5": 0.7463,
-    "A_over_0.5": 0.6791,
-    "H_over_1.5": 0.3928,
-    "A_over_1.5": 0.2767
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7696,
-    "odds": 1.23,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 16.78,
-     "away": 12.46
-    },
-    "sot": {
-     "home": 5.85,
-     "away": 3.87
-    },
-    "cards": {
-     "home": 1.75,
-     "away": 1.86
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Juventus",
-     "line": 1.5,
-     "prob": 0.8652
-    },
-    {
-     "stat": "sot",
-     "team": "Roma",
-     "line": 3.5,
-     "prob": 0.7975
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "20:00",
-   "league": "LaLiga",
-   "home": "Barcelona",
-   "away": "Sociedad",
-   "lambda": [
-    3.168,
-    0.903
-   ],
-   "probs": {
-    "1": 0.8902,
-    "X": 0.0947,
-    "2": 0.0653,
-    "1X": 0.9569,
-    "X2": 0.1599,
-    "12": 0.9275,
-    "Over_1.5": 0.8417,
-    "Over_2.5": 0.7936,
-    "Over_3.5": 0.5854,
-    "Under_1.5": 0.085,
-    "Under_2.5": 0.1717,
-    "Under_3.5": 0.4198,
-    "H_over_0.5": 0.9198,
-    "A_over_0.5": 0.6455,
-    "H_over_1.5": 0.8231,
-    "A_over_1.5": 0.2288
-   },
-   "best": null,
-   "expected_stats": {
-    "shots": {
-     "home": 22.87,
-     "away": 10.07
-    },
-    "sot": {
-     "home": 8.88,
-     "away": 3.84
-    },
-    "cards": {
-     "home": 1.9,
-     "away": 3.02
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Sociedad",
-     "line": 1.5,
-     "prob": 0.8624
-    },
-    {
-     "stat": "sot",
-     "team": "Barcelona",
-     "line": 6.5,
-     "prob": 0.7459
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "time": "20:30",
-   "league": "LigaPortugal",
-   "home": "Arouca",
-   "away": "Casa Pia",
-   "lambda": [
-    1.544,
-    0.797
-   ],
-   "probs": {
-    "1": 0.506,
-    "X": 0.2662,
-    "2": 0.2154,
-    "1X": 0.7776,
-    "X2": 0.4817,
-    "12": 0.7303,
-    "Over_1.5": 0.6838,
-    "Over_2.5": 0.4419,
-    "Over_3.5": 0.209,
-    "Under_1.5": 0.3284,
-    "Under_2.5": 0.5633,
-    "Under_3.5": 0.7797,
-    "H_over_0.5": 0.7999,
-    "A_over_0.5": 0.5465,
-    "H_over_1.5": 0.4567,
-    "A_over_1.5": 0.1901
-   },
-   "best": {
-    "market": "Under_3.5",
-    "prob": 0.7797,
-    "odds": 1.21,
-    "oddsEstimated": true
-   },
-   "expected_stats": {
-    "shots": {
-     "home": 13.53,
-     "away": 10.45
-    },
-    "sot": {
-     "home": 4.76,
-     "away": 2.98
-    },
-    "cards": {
-     "home": 2.8,
-     "away": 1.91
-    }
-   },
-   "stat_tips": [
-    {
-     "stat": "sot",
-     "team": "Casa Pia",
-     "line": 0.5,
-     "prob": 0.9262
-    },
-    {
-     "stat": "sot",
-     "team": "Arouca",
-     "line": 2.5,
-     "prob": 0.8165
-    }
-   ]
-  },
   {
    "date": "2026-12-20",
    "time": "11:30",
@@ -1959,7 +74,7 @@
    "away": "Malaga",
    "lambda": [
     2.062,
-    0.683
+    0.684
    ],
    "probs": {
     "1": 0.5815,
@@ -1968,14 +83,14 @@
     "1X": 0.8492,
     "X2": 0.4024,
     "12": 0.7697,
-    "Over_1.5": 0.7508,
+    "Over_1.5": 0.7509,
     "Over_2.5": 0.5759,
     "Over_3.5": 0.2959,
     "Under_1.5": 0.2378,
     "Under_2.5": 0.4293,
     "Under_3.5": 0.7064,
     "H_over_0.5": 0.873,
-    "A_over_0.5": 0.4951,
+    "A_over_0.5": 0.4952,
     "H_over_1.5": 0.6451,
     "A_over_1.5": 0.1501
    },
@@ -2096,7 +211,7 @@
     "12": 0.7047,
     "Over_1.5": 0.6893,
     "Over_2.5": 0.447,
-    "Over_3.5": 0.1959,
+    "Over_3.5": 0.1958,
     "Under_1.5": 0.3228,
     "Under_2.5": 0.5582,
     "Under_3.5": 0.7695,
@@ -2160,17 +275,17 @@
     "Over_1.5": 0.7279,
     "Over_2.5": 0.4755,
     "Over_3.5": 0.2421,
-    "Under_1.5": 0.2744,
+    "Under_1.5": 0.2745,
     "Under_2.5": 0.5441,
     "Under_3.5": 0.7465,
-    "H_over_0.5": 0.7648,
+    "H_over_0.5": 0.7647,
     "A_over_0.5": 0.6896,
     "H_over_1.5": 0.4051,
     "A_over_1.5": 0.3037
    },
    "best": {
     "market": "H_over_0.5",
-    "prob": 0.7648,
+    "prob": 0.7647,
     "odds": 1.23,
     "oddsEstimated": true
    },
@@ -2220,7 +335,7 @@
     "1X": 0.7535,
     "X2": 0.5257,
     "12": 0.7076,
-    "Over_1.5": 0.6941,
+    "Over_1.5": 0.694,
     "Over_2.5": 0.4488,
     "Over_3.5": 0.2105,
     "Under_1.5": 0.3181,
@@ -2229,7 +344,7 @@
     "H_over_0.5": 0.7477,
     "A_over_0.5": 0.662,
     "H_over_1.5": 0.3946,
-    "A_over_1.5": 0.2595
+    "A_over_1.5": 0.2594
    },
    "best": {
     "market": "Under_3.5",
@@ -2415,9 +530,9 @@
     "Under_1.5": 0.2381,
     "Under_2.5": 0.529,
     "Under_3.5": 0.7078,
-    "H_over_0.5": 0.7056,
+    "H_over_0.5": 0.7055,
     "A_over_0.5": 0.8079,
-    "H_over_1.5": 0.3218,
+    "H_over_1.5": 0.3217,
     "A_over_1.5": 0.4692
    },
    "best": {
@@ -2596,22 +711,22 @@
     "X": 0.1808,
     "2": 0.1212,
     "1X": 0.8799,
-    "X2": 0.3019,
+    "X2": 0.302,
     "12": 0.8475,
-    "Over_1.5": 0.7814,
+    "Over_1.5": 0.7813,
     "Over_2.5": 0.6518,
-    "Over_3.5": 0.3631,
-    "Under_1.5": 0.1839,
+    "Over_3.5": 0.363,
+    "Under_1.5": 0.184,
     "Under_2.5": 0.364,
     "Under_3.5": 0.6528,
     "H_over_0.5": 0.9201,
-    "A_over_0.5": 0.5212,
+    "A_over_0.5": 0.5211,
     "H_over_1.5": 0.69,
     "A_over_1.5": 0.1706
    },
    "best": {
     "market": "Over_1.5",
-    "prob": 0.7814,
+    "prob": 0.7813,
     "odds": 1.21,
     "oddsEstimated": true
    },
@@ -2726,7 +841,7 @@
     "12": 0.7383,
     "Over_1.5": 0.7203,
     "Over_2.5": 0.529,
-    "Over_3.5": 0.244,
+    "Over_3.5": 0.2439,
     "Under_1.5": 0.282,
     "Under_2.5": 0.4906,
     "Under_3.5": 0.7447,
@@ -2796,7 +911,7 @@
     "H_over_0.5": 0.7071,
     "A_over_0.5": 0.6609,
     "H_over_1.5": 0.3235,
-    "A_over_1.5": 0.2583
+    "A_over_1.5": 0.2584
    },
    "best": {
     "market": "H_over_0.5",
@@ -2844,7 +959,7 @@
     1.219
    ],
    "probs": {
-    "1": 0.4986,
+    "1": 0.4987,
     "X": 0.2513,
     "2": 0.2501,
     "1X": 0.7465,
@@ -3039,9 +1154,9 @@
     "1X": 0.2334,
     "X2": 0.9311,
     "12": 0.8588,
-    "Over_1.5": 0.7831,
+    "Over_1.5": 0.783,
     "Over_2.5": 0.7122,
-    "Over_3.5": 0.339,
+    "Over_3.5": 0.3389,
     "Under_1.5": 0.2056,
     "Under_2.5": 0.2901,
     "Under_3.5": 0.6732,
@@ -3104,7 +1219,7 @@
     "12": 0.7063,
     "Over_1.5": 0.5718,
     "Over_2.5": 0.4012,
-    "Over_3.5": 0.1301,
+    "Over_3.5": 0.1302,
     "Under_1.5": 0.4334,
     "Under_2.5": 0.6039,
     "Under_3.5": 0.7924,
@@ -3230,12 +1345,12 @@
     "12": 0.7493,
     "Over_1.5": 0.8094,
     "Over_2.5": 0.653,
-    "Over_3.5": 0.4926,
-    "Under_1.5": 0.1131,
+    "Over_3.5": 0.4925,
+    "Under_1.5": 0.1132,
     "Under_2.5": 0.3628,
     "Under_3.5": 0.5271,
     "H_over_0.5": 0.8611,
-    "A_over_0.5": 0.8094,
+    "A_over_0.5": 0.8093,
     "H_over_1.5": 0.6371,
     "A_over_1.5": 0.4957
    },
@@ -3350,7 +1465,7 @@
    "probs": {
     "1": 0.1515,
     "X": 0.2177,
-    "2": 0.6211,
+    "2": 0.6212,
     "1X": 0.3691,
     "X2": 0.8768,
     "12": 0.7754,
@@ -3425,7 +1540,7 @@
     "Under_3.5": 0.7103,
     "H_over_0.5": 0.8236,
     "A_over_0.5": 0.6774,
-    "H_over_1.5": 0.5172,
+    "H_over_1.5": 0.5173,
     "A_over_1.5": 0.2749
    },
    "best": {
@@ -3485,7 +1600,7 @@
     "Over_3.5": 0.5664,
     "Under_1.5": 0.0963,
     "Under_2.5": 0.242,
-    "Under_3.5": 0.4388,
+    "Under_3.5": 0.4387,
     "H_over_0.5": 0.92,
     "A_over_0.5": 0.6014,
     "H_over_1.5": 0.8239,
@@ -3663,21 +1778,21 @@
     1.187
    ],
    "probs": {
-    "1": 0.4199,
+    "1": 0.4198,
     "X": 0.2843,
     "2": 0.2959,
     "1X": 0.7007,
     "X2": 0.5558,
     "12": 0.7123,
     "Over_1.5": 0.742,
-    "Over_2.5": 0.4921,
-    "Over_3.5": 0.2732,
+    "Over_2.5": 0.492,
+    "Over_3.5": 0.2731,
     "Under_1.5": 0.2466,
     "Under_2.5": 0.5276,
     "Under_3.5": 0.7292,
     "H_over_0.5": 0.78,
     "A_over_0.5": 0.715,
-    "H_over_1.5": 0.4269,
+    "H_over_1.5": 0.4268,
     "A_over_1.5": 0.3328
    },
    "best": {
@@ -3729,10 +1844,10 @@
     "1": 0.3259,
     "X": 0.2799,
     "2": 0.3942,
-    "1X": 0.6148,
+    "1X": 0.6149,
     "X2": 0.6848,
     "12": 0.7167,
-    "Over_1.5": 0.7118,
+    "Over_1.5": 0.7119,
     "Over_2.5": 0.4366,
     "Over_3.5": 0.2264,
     "Under_1.5": 0.3003,
@@ -3803,7 +1918,7 @@
     "Under_3.5": 0.5978,
     "H_over_0.5": 0.8067,
     "A_over_0.5": 0.8104,
-    "H_over_1.5": 0.4913,
+    "H_over_1.5": 0.4912,
     "A_over_1.5": 0.4731
    },
    "best": {
@@ -3867,7 +1982,7 @@
     "H_over_0.5": 0.6573,
     "A_over_0.5": 0.8132,
     "H_over_1.5": 0.2548,
-    "A_over_1.5": 0.4777
+    "A_over_1.5": 0.4776
    },
    "best": {
     "market": "X2",
@@ -3911,7 +2026,7 @@
    "home": "Lincoln City",
    "away": "West Bromwich Albion",
    "lambda": [
-    0.898,
+    0.899,
     1.445
    ],
    "probs": {
@@ -3926,15 +2041,15 @@
     "Over_3.5": 0.2096,
     "Under_1.5": 0.3181,
     "Under_2.5": 0.5897,
-    "Under_3.5": 0.7791,
+    "Under_3.5": 0.779,
     "H_over_0.5": 0.6435,
     "A_over_0.5": 0.7778,
-    "H_over_1.5": 0.2269,
+    "H_over_1.5": 0.227,
     "A_over_1.5": 0.4237
    },
    "best": {
     "market": "Under_3.5",
-    "prob": 0.7791,
+    "prob": 0.779,
     "odds": 1.21,
     "oddsEstimated": true
    },
@@ -4050,7 +2165,7 @@
     "Over_1.5": 0.7117,
     "Over_2.5": 0.4485,
     "Over_3.5": 0.236,
-    "Under_1.5": 0.2907,
+    "Under_1.5": 0.2906,
     "Under_2.5": 0.5567,
     "Under_3.5": 0.7526,
     "H_over_0.5": 0.7285,
@@ -4104,26 +2219,26 @@
     1.002
    ],
    "probs": {
-    "1": 0.5028,
+    "1": 0.5027,
     "X": 0.2534,
     "2": 0.2315,
-    "1X": 0.7616,
+    "1X": 0.7615,
     "X2": 0.4849,
     "12": 0.7432,
-    "Over_1.5": 0.7415,
+    "Over_1.5": 0.7414,
     "Over_2.5": 0.4867,
-    "Over_3.5": 0.2685,
-    "Under_1.5": 0.2608,
-    "Under_2.5": 0.5329,
+    "Over_3.5": 0.2684,
+    "Under_1.5": 0.2609,
+    "Under_2.5": 0.533,
     "Under_3.5": 0.7339,
-    "H_over_0.5": 0.8005,
+    "H_over_0.5": 0.8004,
     "A_over_0.5": 0.6674,
     "H_over_1.5": 0.4811,
     "A_over_1.5": 0.2648
    },
    "best": {
     "market": "1X",
-    "prob": 0.7616,
+    "prob": 0.7615,
     "odds": 1.24,
     "oddsEstimated": true
    },
@@ -4232,11 +2347,11 @@
    "probs": {
     "1": 0.5269,
     "X": 0.2074,
-    "2": 0.2533,
+    "2": 0.2534,
     "1X": 0.7432,
     "X2": 0.4608,
     "12": 0.7856,
-    "Over_1.5": 0.8063,
+    "Over_1.5": 0.8064,
     "Over_2.5": 0.7135,
     "Over_3.5": 0.5213,
     "Under_1.5": 0.1162,
@@ -4298,7 +2413,7 @@
     "2": 0.1785,
     "1X": 0.8497,
     "X2": 0.4087,
-    "12": 0.7629,
+    "12": 0.7628,
     "Over_1.5": 0.7486,
     "Over_2.5": 0.5344,
     "Over_3.5": 0.2935,
@@ -4312,7 +2427,7 @@
    },
    "best": {
     "market": "12",
-    "prob": 0.7629,
+    "prob": 0.7628,
     "odds": 1.24,
     "oddsEstimated": true
    },
@@ -4420,11 +2535,11 @@
    ],
    "probs": {
     "1": 0.255,
-    "X": 0.303,
+    "X": 0.3029,
     "2": 0.4421,
     "1X": 0.5336,
     "X2": 0.7416,
-    "12": 0.7077,
+    "12": 0.7078,
     "Over_1.5": 0.6975,
     "Over_2.5": 0.4072,
     "Over_3.5": 0.2031,
@@ -4482,7 +2597,7 @@
     2.341
    ],
    "probs": {
-    "1": 0.1394,
+    "1": 0.1395,
     "X": 0.1991,
     "2": 0.7068,
     "1X": 0.3386,
@@ -4490,8 +2605,8 @@
     "12": 0.8291,
     "Over_1.5": 0.7789,
     "Over_2.5": 0.6633,
-    "Over_3.5": 0.4314,
-    "Under_1.5": 0.1436,
+    "Over_3.5": 0.4313,
+    "Under_1.5": 0.1437,
     "Under_2.5": 0.3489,
     "Under_3.5": 0.5738,
     "H_over_0.5": 0.6712,
@@ -4547,17 +2662,17 @@
    "probs": {
     "1": 0.3512,
     "X": 0.2867,
-    "2": 0.3621,
+    "2": 0.3622,
     "1X": 0.6469,
     "X2": 0.6579,
     "12": 0.7099,
     "Over_1.5": 0.7438,
     "Over_2.5": 0.4943,
     "Over_3.5": 0.2751,
-    "Under_1.5": 0.2448,
+    "Under_1.5": 0.2449,
     "Under_2.5": 0.5254,
     "Under_3.5": 0.7272,
-    "H_over_0.5": 0.7353,
+    "H_over_0.5": 0.7352,
     "A_over_0.5": 0.7415,
     "H_over_1.5": 0.378,
     "A_over_1.5": 0.3863
@@ -4605,29 +2720,29 @@
    "away": "Liverpool",
    "lambda": [
     1.29,
-    1.013
+    1.012
    ],
    "probs": {
     "1": 0.4148,
     "X": 0.3071,
     "2": 0.2781,
     "1X": 0.7185,
-    "X2": 0.5608,
+    "X2": 0.5609,
     "12": 0.7036,
     "Over_1.5": 0.6955,
     "Over_2.5": 0.4047,
     "Over_3.5": 0.2012,
-    "Under_1.5": 0.3166,
-    "Under_2.5": 0.6004,
-    "Under_3.5": 0.7874,
+    "Under_1.5": 0.3167,
+    "Under_2.5": 0.6005,
+    "Under_3.5": 0.7875,
     "H_over_0.5": 0.7289,
     "A_over_0.5": 0.6714,
-    "H_over_1.5": 0.3698,
-    "A_over_1.5": 0.2689
+    "H_over_1.5": 0.3697,
+    "A_over_1.5": 0.2688
    },
    "best": {
     "market": "Under_3.5",
-    "prob": 0.7874,
+    "prob": 0.7875,
     "odds": 1.2,
     "oddsEstimated": true
    },
@@ -4731,14 +2846,14 @@
    "away": "Chelsea",
    "lambda": [
     1.321,
-    2.573
+    2.574
    ],
    "probs": {
     "1": 0.1724,
     "X": 0.1904,
     "2": 0.6275,
     "1X": 0.3628,
-    "X2": 0.8558,
+    "X2": 0.8559,
     "12": 0.8379,
     "Over_1.5": 0.8343,
     "Over_2.5": 0.7484,
@@ -4867,7 +2982,7 @@
     "X2": 0.567,
     "12": 0.7225,
     "Over_1.5": 0.7751,
-    "Over_2.5": 0.5577,
+    "Over_2.5": 0.5576,
     "Over_3.5": 0.3151,
     "Under_1.5": 0.2136,
     "Under_2.5": 0.462,
@@ -4929,15 +3044,15 @@
     "1X": 0.3327,
     "X2": 0.8828,
     "12": 0.7787,
-    "Over_1.5": 0.776,
-    "Over_2.5": 0.5626,
+    "Over_1.5": 0.7759,
+    "Over_2.5": 0.5625,
     "Over_3.5": 0.3197,
     "Under_1.5": 0.2127,
     "Under_2.5": 0.4571,
     "Under_3.5": 0.6924,
     "H_over_0.5": 0.5356,
-    "A_over_0.5": 0.8753,
-    "H_over_1.5": 0.1816,
+    "A_over_0.5": 0.8752,
+    "H_over_1.5": 0.1815,
     "A_over_1.5": 0.6497
    },
    "best": {
@@ -4989,7 +3104,7 @@
     "1": 0.1377,
     "X": 0.1639,
     "2": 0.7438,
-    "1X": 0.3016,
+    "1X": 0.3015,
     "X2": 0.8635,
     "12": 0.8644,
     "Over_1.5": 0.814,
@@ -5057,12 +3172,12 @@
     "12": 0.7254,
     "Over_1.5": 0.6622,
     "Over_2.5": 0.3868,
-    "Over_3.5": 0.1876,
+    "Over_3.5": 0.1877,
     "Under_1.5": 0.3536,
-    "Under_2.5": 0.6291,
+    "Under_2.5": 0.629,
     "Under_3.5": 0.7777,
-    "H_over_0.5": 0.7106,
-    "A_over_0.5": 0.6702,
+    "H_over_0.5": 0.7107,
+    "A_over_0.5": 0.6703,
     "H_over_1.5": 0.3468,
     "A_over_1.5": 0.2677
    },
@@ -5116,7 +3231,7 @@
     "X": 0.14,
     "2": 0.0667,
     "1X": 0.9555,
-    "X2": 0.2068,
+    "X2": 0.2067,
     "12": 0.8611,
     "Over_1.5": 0.7671,
     "Over_2.5": 0.5692,
@@ -5247,12 +3362,12 @@
     "Over_1.5": 0.6566,
     "Over_2.5": 0.38,
     "Over_3.5": 0.1826,
-    "Under_1.5": 0.3593,
+    "Under_1.5": 0.3592,
     "Under_2.5": 0.6358,
     "Under_3.5": 0.7827,
-    "H_over_0.5": 0.6055,
+    "H_over_0.5": 0.6056,
     "A_over_0.5": 0.7671,
-    "H_over_1.5": 0.1945,
+    "H_over_1.5": 0.1946,
     "A_over_1.5": 0.4084
    },
    "best": {
@@ -5301,22 +3416,22 @@
     0.766
    ],
    "probs": {
-    "1": 0.446,
+    "1": 0.4459,
     "X": 0.3297,
     "2": 0.2243,
-    "1X": 0.7688,
+    "1X": 0.7687,
     "X2": 0.5297,
     "12": 0.681,
     "Over_1.5": 0.6004,
     "Over_2.5": 0.3113,
-    "Over_3.5": 0.135,
-    "Under_1.5": 0.4047,
-    "Under_2.5": 0.7008,
+    "Over_3.5": 0.1349,
+    "Under_1.5": 0.4048,
+    "Under_2.5": 0.7009,
     "Under_3.5": 0.7876,
-    "H_over_0.5": 0.7156,
+    "H_over_0.5": 0.7155,
     "A_over_0.5": 0.5325,
     "H_over_1.5": 0.3335,
-    "A_over_1.5": 0.1792
+    "A_over_1.5": 0.1791
    },
    "best": {
     "market": "Under_3.5",
@@ -5360,7 +3475,7 @@
    "home": "Tottenham Hotspur",
    "away": "Brighton & Hove Albion",
    "lambda": [
-    1.041,
+    1.04,
     1.409
    ],
    "probs": {
@@ -5369,7 +3484,7 @@
     "2": 0.4413,
     "1X": 0.5344,
     "X2": 0.7317,
-    "12": 0.7027,
+    "12": 0.7028,
     "Over_1.5": 0.7177,
     "Over_2.5": 0.4433,
     "Over_3.5": 0.2318,
@@ -5433,7 +3548,7 @@
     "1X": 0.6441,
     "X2": 0.6701,
     "12": 0.7021,
-    "Over_1.5": 0.6688,
+    "Over_1.5": 0.6689,
     "Over_2.5": 0.3865,
     "Over_3.5": 0.1875,
     "Under_1.5": 0.3433,
@@ -5490,13 +3605,13 @@
     0.993
    ],
    "probs": {
-    "1": 0.573,
+    "1": 0.5729,
     "X": 0.2231,
     "2": 0.1878,
-    "1X": 0.8405,
-    "X2": 0.4109,
+    "1X": 0.8404,
+    "X2": 0.411,
     "12": 0.7699,
-    "Over_1.5": 0.7791,
+    "Over_1.5": 0.7792,
     "Over_2.5": 0.5633,
     "Over_3.5": 0.3343,
     "Under_1.5": 0.2095,
@@ -5509,7 +3624,7 @@
    },
    "best": {
     "market": "Over_1.5",
-    "prob": 0.7791,
+    "prob": 0.7792,
     "odds": 1.21,
     "oddsEstimated": true
    },
@@ -5612,7 +3727,7 @@
    "home": "Middlesbrough",
    "away": "Bolton Wanderers",
    "lambda": [
-    2.394,
+    2.393,
     1.165
    ],
    "probs": {
@@ -5630,12 +3745,12 @@
     "Under_3.5": 0.5438,
     "H_over_0.5": 0.9286,
     "A_over_0.5": 0.708,
-    "H_over_1.5": 0.7102,
-    "A_over_1.5": 0.3245
+    "H_over_1.5": 0.7101,
+    "A_over_1.5": 0.3246
    },
    "best": {
     "market": "H_over_1.5",
-    "prob": 0.7102,
+    "prob": 0.7101,
     "odds": 1.33,
     "oddsEstimated": true
    },
@@ -5675,25 +3790,25 @@
    "home": "Millwall",
    "away": "Portsmouth",
    "lambda": [
-    1.393,
+    1.392,
     0.956
    ],
    "probs": {
     "1": 0.4671,
     "X": 0.2774,
-    "2": 0.2554,
+    "2": 0.2555,
     "1X": 0.7411,
     "X2": 0.53,
-    "12": 0.7192,
+    "12": 0.7191,
     "Over_1.5": 0.6952,
     "Over_2.5": 0.4169,
-    "Over_3.5": 0.2107,
+    "Over_3.5": 0.2106,
     "Under_1.5": 0.3169,
     "Under_2.5": 0.5883,
     "Under_3.5": 0.778,
-    "H_over_0.5": 0.7651,
+    "H_over_0.5": 0.765,
     "A_over_0.5": 0.6504,
-    "H_over_1.5": 0.4056,
+    "H_over_1.5": 0.4055,
     "A_over_1.5": 0.2482
    },
    "best": {
@@ -5746,14 +3861,14 @@
     "X": 0.2275,
     "2": 0.1758,
     "1X": 0.8525,
-    "X2": 0.4032,
+    "X2": 0.4033,
     "12": 0.7656,
     "Over_1.5": 0.7535,
     "Over_2.5": 0.5412,
     "Over_3.5": 0.2998,
     "Under_1.5": 0.2352,
     "Under_2.5": 0.4784,
-    "Under_3.5": 0.7025,
+    "Under_3.5": 0.7026,
     "H_over_0.5": 0.843,
     "A_over_0.5": 0.6451,
     "H_over_1.5": 0.6056,
@@ -5878,8 +3993,8 @@
     "Over_2.5": 0.4705,
     "Over_3.5": 0.2545,
     "Under_1.5": 0.2735,
-    "Under_2.5": 0.5492,
-    "Under_3.5": 0.7479,
+    "Under_2.5": 0.5491,
+    "Under_3.5": 0.7478,
     "H_over_0.5": 0.6164,
     "A_over_0.5": 0.8199,
     "H_over_1.5": 0.2035,
@@ -5931,20 +4046,20 @@
     0.78
    ],
    "probs": {
-    "1": 0.5581,
+    "1": 0.558,
     "X": 0.2508,
     "2": 0.175,
-    "1X": 0.8533,
-    "X2": 0.4258,
+    "1X": 0.8532,
+    "X2": 0.4259,
     "12": 0.7458,
     "Over_1.5": 0.7085,
-    "Over_2.5": 0.4331,
+    "Over_2.5": 0.433,
     "Over_3.5": 0.2235,
     "Under_1.5": 0.3036,
     "Under_2.5": 0.5721,
     "Under_3.5": 0.7652,
-    "H_over_0.5": 0.8029,
-    "A_over_0.5": 0.5386,
+    "H_over_0.5": 0.8028,
+    "A_over_0.5": 0.5387,
     "H_over_1.5": 0.485,
     "A_over_1.5": 0.1839
    },
@@ -5998,7 +4113,7 @@
     "X": 0.2033,
     "2": 0.2001,
     "1X": 0.793,
-    "X2": 0.4033,
+    "X2": 0.4034,
     "12": 0.7898,
     "Over_1.5": 0.7812,
     "Over_2.5": 0.6784,
@@ -6006,10 +4121,10 @@
     "Under_1.5": 0.1414,
     "Under_2.5": 0.3338,
     "Under_3.5": 0.5567,
-    "H_over_0.5": 0.8908,
-    "A_over_0.5": 0.7087,
-    "H_over_1.5": 0.683,
-    "A_over_1.5": 0.3444
+    "H_over_0.5": 0.8907,
+    "A_over_0.5": 0.7088,
+    "H_over_1.5": 0.6829,
+    "A_over_1.5": 0.3445
    },
    "best": {
     "market": "Over_1.5",
@@ -6054,7 +4169,7 @@
    "away": "West Ham United",
    "lambda": [
     2.019,
-    1.504
+    1.505
    ],
    "probs": {
     "1": 0.4947,
@@ -6062,7 +4177,7 @@
     "2": 0.2863,
     "1X": 0.7103,
     "X2": 0.5024,
-    "12": 0.7741,
+    "12": 0.774,
     "Over_1.5": 0.7911,
     "Over_2.5": 0.6956,
     "Over_3.5": 0.4684,
@@ -6076,7 +4191,7 @@
    },
    "best": {
     "market": "12",
-    "prob": 0.7741,
+    "prob": 0.774,
     "odds": 1.22,
     "oddsEstimated": true
    },
@@ -6132,7 +4247,7 @@
     "Under_1.5": 0.2404,
     "Under_2.5": 0.4986,
     "Under_3.5": 0.7209,
-    "H_over_0.5": 0.6699,
+    "H_over_0.5": 0.6698,
     "A_over_0.5": 0.8106,
     "H_over_1.5": 0.2673,
     "A_over_1.5": 0.4978
@@ -6183,22 +4298,22 @@
     1.428
    ],
    "probs": {
-    "1": 0.4861,
+    "1": 0.4862,
     "X": 0.2133,
     "2": 0.3005,
     "1X": 0.7102,
     "X2": 0.511,
     "12": 0.7797,
     "Over_1.5": 0.8009,
-    "Over_2.5": 0.6561,
+    "Over_2.5": 0.6562,
     "Over_3.5": 0.4194,
     "Under_1.5": 0.1644,
     "Under_2.5": 0.3597,
     "Under_3.5": 0.5858,
     "H_over_0.5": 0.8447,
     "A_over_0.5": 0.7736,
-    "H_over_1.5": 0.6087,
-    "A_over_1.5": 0.4176
+    "H_over_1.5": 0.6088,
+    "A_over_1.5": 0.4177
    },
    "best": {
     "market": "12",
@@ -6247,21 +4362,21 @@
    ],
    "probs": {
     "1": 0.1261,
-    "X": 0.1847,
+    "X": 0.1846,
     "2": 0.7346,
-    "1X": 0.3108,
+    "1X": 0.3107,
     "X2": 0.875,
     "12": 0.8436,
     "Over_1.5": 0.7963,
     "Over_2.5": 0.6944,
     "Over_3.5": 0.467,
     "Under_1.5": 0.1263,
-    "Under_2.5": 0.3178,
-    "Under_3.5": 0.5527,
+    "Under_2.5": 0.3177,
+    "Under_3.5": 0.5526,
     "H_over_0.5": 0.6727,
     "A_over_0.5": 0.9379,
     "H_over_1.5": 0.2701,
-    "A_over_1.5": 0.7169
+    "A_over_1.5": 0.717
    },
    "best": {
     "market": "2",
@@ -6310,9 +4425,9 @@
    ],
    "probs": {
     "1": 0.2927,
-    "X": 0.2575,
+    "X": 0.2574,
     "2": 0.4499,
-    "1X": 0.5258,
+    "1X": 0.5257,
     "X2": 0.7039,
     "12": 0.7391,
     "Over_1.5": 0.7892,
@@ -6375,16 +4490,16 @@
     "1": 0.1549,
     "X": 0.2794,
     "2": 0.5496,
-    "1X": 0.4343,
+    "1X": 0.4342,
     "X2": 0.8734,
     "12": 0.7172,
-    "Over_1.5": 0.6781,
+    "Over_1.5": 0.678,
     "Over_2.5": 0.3868,
     "Over_3.5": 0.1877,
     "Under_1.5": 0.3341,
     "Under_2.5": 0.629,
     "Under_3.5": 0.7776,
-    "H_over_0.5": 0.5,
+    "H_over_0.5": 0.4999,
     "A_over_0.5": 0.7997,
     "H_over_1.5": 0.1534,
     "A_over_1.5": 0.4563
@@ -6442,8 +4557,8 @@
     "X2": 0.5192,
     "12": 0.7181,
     "Over_1.5": 0.7493,
-    "Over_2.5": 0.4841,
-    "Over_3.5": 0.2662,
+    "Over_2.5": 0.484,
+    "Over_3.5": 0.2661,
     "Under_1.5": 0.253,
     "Under_2.5": 0.5356,
     "Under_3.5": 0.7362,
@@ -6512,7 +4627,7 @@
     "Under_3.5": 0.7301,
     "H_over_0.5": 0.7937,
     "A_over_0.5": 0.6947,
-    "H_over_1.5": 0.4472,
+    "H_over_1.5": 0.4471,
     "A_over_1.5": 0.3093
    },
    "best": {
@@ -6573,7 +4688,7 @@
     "Under_1.5": 0.1672,
     "Under_2.5": 0.3911,
     "Under_3.5": 0.6302,
-    "H_over_0.5": 0.8072,
+    "H_over_0.5": 0.8071,
     "A_over_0.5": 0.8052,
     "H_over_1.5": 0.468,
     "A_over_1.5": 0.4649
@@ -6698,8 +4813,8 @@
     "Over_3.5": 0.3313,
     "Under_1.5": 0.2205,
     "Under_2.5": 0.445,
-    "Under_3.5": 0.6809,
-    "H_over_0.5": 0.754,
+    "Under_3.5": 0.6808,
+    "H_over_0.5": 0.7541,
     "A_over_0.5": 0.7944,
     "H_over_1.5": 0.4034,
     "A_over_1.5": 0.4482
@@ -6754,7 +4869,7 @@
     "X": 0.2691,
     "2": 0.4546,
     "1X": 0.5425,
-    "X2": 0.7202,
+    "X2": 0.7203,
     "12": 0.7275,
     "Over_1.5": 0.7201,
     "Over_2.5": 0.4591,
@@ -6762,7 +4877,7 @@
     "Under_1.5": 0.2822,
     "Under_2.5": 0.5605,
     "Under_3.5": 0.7438,
-    "H_over_0.5": 0.6761,
+    "H_over_0.5": 0.676,
     "A_over_0.5": 0.7776,
     "H_over_1.5": 0.2889,
     "A_over_1.5": 0.4234
@@ -6809,30 +4924,30 @@
    "home": "Birmingham City",
    "away": "Portsmouth",
    "lambda": [
-    1.537,
+    1.536,
     0.889
    ],
    "probs": {
     "1": 0.5099,
     "X": 0.2627,
     "2": 0.2151,
-    "1X": 0.778,
+    "1X": 0.7779,
     "X2": 0.4778,
     "12": 0.7339,
     "Over_1.5": 0.7118,
     "Over_2.5": 0.4368,
     "Over_3.5": 0.2265,
     "Under_1.5": 0.3003,
-    "Under_2.5": 0.5683,
+    "Under_2.5": 0.5684,
     "Under_3.5": 0.7621,
     "H_over_0.5": 0.7984,
     "A_over_0.5": 0.6395,
     "H_over_1.5": 0.4543,
-    "A_over_1.5": 0.2233
+    "A_over_1.5": 0.2234
    },
    "best": {
     "market": "1X",
-    "prob": 0.778,
+    "prob": 0.7779,
     "odds": 1.21,
     "oddsEstimated": true
    },
@@ -6885,7 +5000,7 @@
     "Over_1.5": 0.7818,
     "Over_2.5": 0.6022,
     "Over_3.5": 0.3733,
-    "Under_1.5": 0.1836,
+    "Under_1.5": 0.1835,
     "Under_2.5": 0.403,
     "Under_3.5": 0.6425,
     "H_over_0.5": 0.7154,
@@ -6939,7 +5054,7 @@
     1.059
    ],
    "probs": {
-    "1": 0.4143,
+    "1": 0.4142,
     "X": 0.2837,
     "2": 0.302,
     "1X": 0.7087,
@@ -6948,8 +5063,8 @@
     "Over_1.5": 0.695,
     "Over_2.5": 0.4165,
     "Over_3.5": 0.2104,
-    "Under_1.5": 0.3172,
-    "Under_2.5": 0.5887,
+    "Under_1.5": 0.3171,
+    "Under_2.5": 0.5886,
     "Under_3.5": 0.7783,
     "H_over_0.5": 0.7284,
     "A_over_0.5": 0.6732,
@@ -7007,7 +5122,7 @@
     "2": 0.1305,
     "1X": 0.8707,
     "X2": 0.328,
-    "12": 0.8308,
+    "12": 0.8307,
     "Over_1.5": 0.7809,
     "Over_2.5": 0.5662,
     "Over_3.5": 0.3372,
@@ -7065,10 +5180,10 @@
     0.931
    ],
    "probs": {
-    "1": 0.7299,
+    "1": 0.7298,
     "X": 0.1828,
     "2": 0.1327,
-    "1X": 0.8685,
+    "1X": 0.8684,
     "X2": 0.3155,
     "12": 0.8454,
     "Over_1.5": 0.8039,
@@ -7084,7 +5199,7 @@
    },
    "best": {
     "market": "1",
-    "prob": 0.7299,
+    "prob": 0.7298,
     "odds": 1.29,
     "oddsEstimated": true
    },
@@ -7132,22 +5247,22 @@
     "X": 0.1657,
     "2": 0.1466,
     "1X": 0.8546,
-    "X2": 0.3122,
+    "X2": 0.3123,
     "12": 0.8626,
     "Over_1.5": 0.8301,
-    "Over_2.5": 0.7515,
+    "Over_2.5": 0.7514,
     "Over_3.5": 0.5693,
     "Under_1.5": 0.0966,
     "Under_2.5": 0.2509,
     "Under_3.5": 0.4503,
     "H_over_0.5": 0.953,
     "A_over_0.5": 0.7064,
-    "H_over_1.5": 0.7655,
+    "H_over_1.5": 0.7654,
     "A_over_1.5": 0.3416
    },
    "best": {
     "market": "H_over_1.5",
-    "prob": 0.7655,
+    "prob": 0.7654,
     "odds": 1.23,
     "oddsEstimated": true
    },
@@ -7262,7 +5377,7 @@
     "12": 0.7245,
     "Over_1.5": 0.7257,
     "Over_2.5": 0.4661,
-    "Over_3.5": 0.2508,
+    "Over_3.5": 0.2507,
     "Under_1.5": 0.2766,
     "Under_2.5": 0.5535,
     "Under_3.5": 0.7516,
@@ -7321,7 +5436,7 @@
     "X": 0.295,
     "2": 0.2396,
     "1X": 0.7535,
-    "X2": 0.5317,
+    "X2": 0.5318,
     "12": 0.7015,
     "Over_1.5": 0.64,
     "Over_2.5": 0.3514,
@@ -7330,7 +5445,7 @@
     "Under_2.5": 0.6644,
     "Under_3.5": 0.8032,
     "H_over_0.5": 0.7244,
-    "A_over_0.5": 0.6145,
+    "A_over_0.5": 0.6146,
     "H_over_1.5": 0.364,
     "A_over_1.5": 0.2019
    },
@@ -7392,7 +5507,7 @@
     "Under_1.5": 0.1716,
     "Under_2.5": 0.3842,
     "Under_3.5": 0.6229,
-    "H_over_0.5": 0.8506,
+    "H_over_0.5": 0.8505,
     "A_over_0.5": 0.7262,
     "H_over_1.5": 0.6167,
     "A_over_1.5": 0.3663
@@ -7448,7 +5563,7 @@
     "2": 0.3919,
     "1X": 0.6172,
     "X2": 0.6549,
-    "12": 0.7427,
+    "12": 0.7426,
     "Over_1.5": 0.7726,
     "Over_2.5": 0.5678,
     "Over_3.5": 0.3247,
@@ -7521,7 +5636,7 @@
     "H_over_0.5": 0.736,
     "A_over_0.5": 0.6173,
     "H_over_1.5": 0.3789,
-    "A_over_1.5": 0.2043
+    "A_over_1.5": 0.2042
    },
    "best": {
     "market": "1X",
@@ -7569,7 +5684,7 @@
     1.115
    ],
    "probs": {
-    "1": 0.3528,
+    "1": 0.3527,
     "X": 0.293,
     "2": 0.3542,
     "1X": 0.6549,
@@ -7635,8 +5750,8 @@
     "1": 0.5738,
     "X": 0.232,
     "2": 0.178,
-    "1X": 0.8503,
-    "X2": 0.41,
+    "1X": 0.8502,
+    "X2": 0.4101,
     "12": 0.761,
     "Over_1.5": 0.7831,
     "Over_2.5": 0.5921,
@@ -7701,15 +5816,15 @@
     "1X": 0.4921,
     "X2": 0.765,
     "12": 0.7325,
-    "Over_1.5": 0.7157,
+    "Over_1.5": 0.7156,
     "Over_2.5": 0.4523,
     "Over_3.5": 0.2392,
     "Under_1.5": 0.2867,
     "Under_2.5": 0.5673,
-    "Under_3.5": 0.7494,
+    "Under_3.5": 0.7495,
     "H_over_0.5": 0.6461,
     "A_over_0.5": 0.7991,
-    "H_over_1.5": 0.2441,
+    "H_over_1.5": 0.244,
     "A_over_1.5": 0.4554
    },
    "best": {
@@ -7888,16 +6003,16 @@
     "X": 0.1079,
     "2": 0.0359,
     "1X": 0.9621,
-    "X2": 0.1438,
+    "X2": 0.1439,
     "12": 0.8932,
     "Over_1.5": 0.7983,
     "Over_2.5": 0.7033,
-    "Over_3.5": 0.4775,
+    "Over_3.5": 0.4774,
     "Under_1.5": 0.1242,
-    "Under_2.5": 0.3088,
-    "Under_3.5": 0.5421,
+    "Under_2.5": 0.3089,
+    "Under_3.5": 0.5422,
     "H_over_0.5": 0.913,
-    "A_over_0.5": 0.4217,
+    "A_over_0.5": 0.4216,
     "H_over_1.5": 0.8022,
     "A_over_1.5": 0.105
    },
@@ -7955,9 +6070,9 @@
     "12": 0.8329,
     "Over_1.5": 0.777,
     "Over_2.5": 0.664,
-    "Over_3.5": 0.4281,
+    "Over_3.5": 0.428,
     "Under_1.5": 0.1455,
-    "Under_2.5": 0.3518,
+    "Under_2.5": 0.3519,
     "Under_3.5": 0.5771,
     "H_over_0.5": 0.9258,
     "A_over_0.5": 0.6574,
@@ -8006,12 +6121,12 @@
    "home": "Liverpool",
    "away": "Coventry City",
    "lambda": [
-    3.0,
+    3.001,
     0.855
    ],
    "probs": {
     "1": 0.821,
-    "X": 0.1333,
+    "X": 0.1332,
     "2": 0.0698,
     "1X": 0.9524,
     "X2": 0.2031,
@@ -8139,23 +6254,23 @@
     "1": 0.2129,
     "X": 0.3311,
     "2": 0.456,
-    "1X": 0.5411,
-    "X2": 0.7802,
+    "1X": 0.5412,
+    "X2": 0.7801,
     "12": 0.6796,
-    "Over_1.5": 0.5895,
-    "Over_2.5": 0.3009,
+    "Over_1.5": 0.5894,
+    "Over_2.5": 0.3008,
     "Over_3.5": 0.1282,
-    "Under_1.5": 0.4157,
-    "Under_2.5": 0.7112,
-    "Under_3.5": 0.7943,
-    "H_over_0.5": 0.5144,
+    "Under_1.5": 0.4158,
+    "Under_2.5": 0.7113,
+    "Under_3.5": 0.7944,
+    "H_over_0.5": 0.5143,
     "A_over_0.5": 0.7155,
     "H_over_1.5": 0.1656,
-    "A_over_1.5": 0.3334
+    "A_over_1.5": 0.3333
    },
    "best": {
     "market": "X2",
-    "prob": 0.7802,
+    "prob": 0.7801,
     "odds": 1.21,
     "oddsEstimated": true
    },
@@ -8528,7 +6643,7 @@
     "Under_3.5": 0.6623,
     "H_over_0.5": 0.674,
     "A_over_0.5": 0.8605,
-    "H_over_1.5": 0.2715,
+    "H_over_1.5": 0.2714,
     "A_over_1.5": 0.6358
    },
    "best": {
@@ -8583,16 +6698,16 @@
     "1X": 0.3157,
     "X2": 0.8682,
     "12": 0.8455,
-    "Over_1.5": 0.8102,
+    "Over_1.5": 0.8101,
     "Over_2.5": 0.6579,
     "Over_3.5": 0.4213,
     "Under_1.5": 0.1552,
-    "Under_2.5": 0.3579,
+    "Under_2.5": 0.358,
     "Under_3.5": 0.5839,
-    "H_over_0.5": 0.6481,
+    "H_over_0.5": 0.648,
     "A_over_0.5": 0.9253,
-    "H_over_1.5": 0.246,
-    "A_over_1.5": 0.7022
+    "H_over_1.5": 0.2459,
+    "A_over_1.5": 0.7021
    },
    "best": {
     "market": "2",
@@ -8841,7 +6956,7 @@
     "Under_1.5": 0.1464,
     "Under_2.5": 0.3439,
     "Under_3.5": 0.5682,
-    "H_over_0.5": 0.7151,
+    "H_over_0.5": 0.7152,
     "A_over_0.5": 0.8823,
     "H_over_1.5": 0.3523,
     "A_over_1.5": 0.6645
@@ -8902,7 +7017,7 @@
     "Over_2.5": 0.5381,
     "Over_3.5": 0.2969,
     "Under_1.5": 0.2453,
-    "Under_2.5": 0.4816,
+    "Under_2.5": 0.4815,
     "Under_3.5": 0.7054,
     "H_over_0.5": 0.8644,
     "A_over_0.5": 0.5267,
@@ -8941,6 +7056,1140 @@
      "team": "Sporting CP",
      "line": 2.5,
      "prob": 0.7949
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "12:30",
+   "league": "SerieA",
+   "home": "Internazionale",
+   "away": "Sassuolo",
+   "lambda": [
+    3.162,
+    0.894
+   ],
+   "probs": {
+    "1": 0.8638,
+    "X": 0.1154,
+    "2": 0.071,
+    "1X": 0.9512,
+    "X2": 0.1864,
+    "12": 0.8858,
+    "Over_1.5": 0.8398,
+    "Over_2.5": 0.7584,
+    "Over_3.5": 0.5823,
+    "Under_1.5": 0.0869,
+    "Under_2.5": 0.2302,
+    "Under_3.5": 0.4229,
+    "H_over_0.5": 0.9195,
+    "A_over_0.5": 0.6417,
+    "H_over_1.5": 0.8222,
+    "A_over_1.5": 0.2253
+   },
+   "best": {
+    "market": "Over_2.5",
+    "prob": 0.7584,
+    "odds": 1.24,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 22.88,
+     "away": 10.23
+    },
+    "sot": {
+     "home": 7.43,
+     "away": 3.65
+    },
+    "cards": {
+     "home": 1.61,
+     "away": 1.43
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Sassuolo",
+     "line": 1.5,
+     "prob": 0.8436
+    },
+    {
+     "stat": "shots",
+     "team": "Sassuolo",
+     "line": 7.5,
+     "prob": 0.7534
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "14:00",
+   "league": "LaLiga",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "lambda": [
+    2.186,
+    1.111
+   ],
+   "probs": {
+    "1": 0.6055,
+    "X": 0.2041,
+    "2": 0.1806,
+    "1X": 0.8476,
+    "X2": 0.3848,
+    "12": 0.789,
+    "Over_1.5": 0.8091,
+    "Over_2.5": 0.6558,
+    "Over_3.5": 0.419,
+    "Under_1.5": 0.1562,
+    "Under_2.5": 0.36,
+    "Under_3.5": 0.5862,
+    "H_over_0.5": 0.8879,
+    "A_over_0.5": 0.6907,
+    "H_over_1.5": 0.6767,
+    "A_over_1.5": 0.3049
+   },
+   "best": {
+    "market": "12",
+    "prob": 0.789,
+    "odds": 1.2,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 15.16,
+     "away": 10.41
+    },
+    "sot": {
+     "home": 6.17,
+     "away": 3.89
+    },
+    "cards": {
+     "home": 1.59,
+     "away": 2.58
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Sevilla",
+     "line": 1.5,
+     "prob": 0.867
+    },
+    {
+     "stat": "shots",
+     "team": "Sevilla",
+     "line": 7.5,
+     "prob": 0.768
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "15:00",
+   "league": "EPL",
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "lambda": [
+    1.902,
+    1.471
+   ],
+   "probs": {
+    "1": 0.4681,
+    "X": 0.2422,
+    "2": 0.2897,
+    "1X": 0.7068,
+    "X2": 0.5291,
+    "12": 0.7509,
+    "Over_1.5": 0.7825,
+    "Over_2.5": 0.6671,
+    "Over_3.5": 0.4357,
+    "Under_1.5": 0.14,
+    "Under_2.5": 0.345,
+    "Under_3.5": 0.5695,
+    "H_over_0.5": 0.8509,
+    "A_over_0.5": 0.7839,
+    "H_over_1.5": 0.6174,
+    "A_over_1.5": 0.4325
+   },
+   "best": {
+    "market": "A_over_0.5",
+    "prob": 0.7839,
+    "odds": 1.2,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 16.11,
+     "away": 11.31
+    },
+    "sot": {
+     "home": 6.53,
+     "away": 3.93
+    },
+    "cards": {
+     "home": 2.09,
+     "away": 3.46
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Newcastle United",
+     "line": 1.5,
+     "prob": 0.8706
+    },
+    {
+     "stat": "shots",
+     "team": "Newcastle United",
+     "line": 8.5,
+     "prob": 0.7486
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "15:00",
+   "league": "Ligue1",
+   "home": "Le Mans",
+   "away": "Lyon",
+   "lambda": [
+    1.26,
+    1.664
+   ],
+   "probs": {
+    "1": 0.2866,
+    "X": 0.2482,
+    "2": 0.4652,
+    "1X": 0.5319,
+    "X2": 0.71,
+    "12": 0.7449,
+    "Over_1.5": 0.7815,
+    "Over_2.5": 0.5648,
+    "Over_3.5": 0.3358,
+    "Under_1.5": 0.2072,
+    "Under_2.5": 0.4404,
+    "Under_3.5": 0.6763,
+    "H_over_0.5": 0.7205,
+    "A_over_0.5": 0.8092,
+    "H_over_1.5": 0.359,
+    "A_over_1.5": 0.4955
+   },
+   "best": {
+    "market": "Over_1.5",
+    "prob": 0.7815,
+    "odds": 1.21,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 13.28,
+     "away": 11.64
+    },
+    "sot": {
+     "home": 4.93,
+     "away": 3.94
+    },
+    "cards": {
+     "home": 2.24,
+     "away": 1.67
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Lyon",
+     "line": 1.5,
+     "prob": 0.8715
+    },
+    {
+     "stat": "sot",
+     "team": "Le Mans",
+     "line": 2.5,
+     "prob": 0.8334
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "15:00",
+   "league": "SerieA",
+   "home": "Como",
+   "away": "Lecce",
+   "lambda": [
+    1.858,
+    0.556
+   ],
+   "probs": {
+    "1": 0.732,
+    "X": 0.2113,
+    "2": 0.102,
+    "1X": 0.8991,
+    "X2": 0.3134,
+    "12": 0.7817,
+    "Over_1.5": 0.7082,
+    "Over_2.5": 0.4341,
+    "Over_3.5": 0.2243,
+    "Under_1.5": 0.3039,
+    "Under_2.5": 0.5711,
+    "Under_3.5": 0.7643,
+    "H_over_0.5": 0.8426,
+    "A_over_0.5": 0.4268,
+    "H_over_1.5": 0.605,
+    "A_over_1.5": 0.1078
+   },
+   "best": {
+    "market": "12",
+    "prob": 0.7817,
+    "odds": 1.21,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 19.12,
+     "away": 7.84
+    },
+    "sot": {
+     "home": 6.34,
+     "away": 2.79
+    },
+    "cards": {
+     "home": 1.24,
+     "away": 2.17
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Lecce",
+     "line": 0.5,
+     "prob": 0.9128
+    },
+    {
+     "stat": "shots",
+     "team": "Lecce",
+     "line": 4.5,
+     "prob": 0.8473
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "15:00",
+   "league": "SerieA",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "lambda": [
+    1.083,
+    1.803
+   ],
+   "probs": {
+    "1": 0.2251,
+    "X": 0.2341,
+    "2": 0.5284,
+    "1X": 0.4593,
+    "X2": 0.7679,
+    "12": 0.759,
+    "Over_1.5": 0.7735,
+    "Over_2.5": 0.5561,
+    "Over_3.5": 0.3274,
+    "Under_1.5": 0.2152,
+    "Under_2.5": 0.4491,
+    "Under_3.5": 0.6847,
+    "H_over_0.5": 0.6815,
+    "A_over_0.5": 0.8338,
+    "H_over_1.5": 0.2949,
+    "A_over_1.5": 0.5354
+   },
+   "best": {
+    "market": "Over_1.5",
+    "prob": 0.7735,
+    "odds": 1.22,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 17.56,
+     "away": 12.25
+    },
+    "sot": {
+     "home": 5.73,
+     "away": 6.3
+    },
+    "cards": {
+     "home": 1.84,
+     "away": 1.67
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Udinese",
+     "line": 3.5,
+     "prob": 0.7853
+    },
+    {
+     "stat": "shots",
+     "team": "Atalanta",
+     "line": 9.5,
+     "prob": 0.7338
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "16:15",
+   "league": "LaLiga",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "lambda": [
+    2.097,
+    0.482
+   ],
+   "probs": {
+    "1": 0.7749,
+    "X": 0.1789,
+    "2": 0.0702,
+    "1X": 0.952,
+    "X2": 0.2491,
+    "12": 0.8494,
+    "Over_1.5": 0.7332,
+    "Over_2.5": 0.4763,
+    "Over_3.5": 0.2594,
+    "Under_1.5": 0.2691,
+    "Under_2.5": 0.5433,
+    "Under_3.5": 0.7429,
+    "H_over_0.5": 0.8775,
+    "A_over_0.5": 0.3823,
+    "H_over_1.5": 0.6544,
+    "A_over_1.5": 0.0847
+   },
+   "best": {
+    "market": "1",
+    "prob": 0.7749,
+    "odds": 1.22,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 18.47,
+     "away": 9.66
+    },
+    "sot": {
+     "home": 7.29,
+     "away": 2.0
+    },
+    "cards": {
+     "home": 2.41,
+     "away": 2.22
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Getafe",
+     "line": 0.5,
+     "prob": 0.8261
+    },
+    {
+     "stat": "shots",
+     "team": "Getafe",
+     "line": 6.5,
+     "prob": 0.8006
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "16:30",
+   "league": "LigaPortugal",
+   "home": "Moreirense",
+   "away": "Académico de Viseu",
+   "lambda": [
+    1.205,
+    1.396
+   ],
+   "probs": {
+    "1": 0.3313,
+    "X": 0.2481,
+    "2": 0.4206,
+    "1X": 0.555,
+    "X2": 0.6794,
+    "12": 0.7449,
+    "Over_1.5": 0.7279,
+    "Over_2.5": 0.4817,
+    "Over_3.5": 0.2641,
+    "Under_1.5": 0.2745,
+    "Under_2.5": 0.5379,
+    "Under_3.5": 0.7382,
+    "H_over_0.5": 0.7043,
+    "A_over_0.5": 0.7659,
+    "H_over_1.5": 0.3391,
+    "A_over_1.5": 0.4067
+   },
+   "best": {
+    "market": "A_over_0.5",
+    "prob": 0.7659,
+    "odds": 1.23,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 16.6,
+     "away": 9.86
+    },
+    "sot": {
+     "home": 4.48,
+     "away": 3.28
+    },
+    "cards": {
+     "home": 2.0,
+     "away": 3.41
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "shots",
+     "team": "Académico de Viseu",
+     "line": 6.5,
+     "prob": 0.8151
+    },
+    {
+     "stat": "sot",
+     "team": "Académico de Viseu",
+     "line": 1.5,
+     "prob": 0.7999
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "17:15",
+   "league": "Ligue1",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "lambda": [
+    1.657,
+    1.02
+   ],
+   "probs": {
+    "1": 0.5068,
+    "X": 0.2517,
+    "2": 0.2292,
+    "1X": 0.7639,
+    "X2": 0.4809,
+    "12": 0.7449,
+    "Over_1.5": 0.7395,
+    "Over_2.5": 0.5204,
+    "Over_3.5": 0.2808,
+    "Under_1.5": 0.2492,
+    "Under_2.5": 0.4993,
+    "Under_3.5": 0.7215,
+    "H_over_0.5": 0.8079,
+    "A_over_0.5": 0.674,
+    "H_over_1.5": 0.4933,
+    "A_over_1.5": 0.2715
+   },
+   "best": {
+    "market": "1X",
+    "prob": 0.7639,
+    "odds": 1.23,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 14.44,
+     "away": 10.26
+    },
+    "sot": {
+     "home": 4.96,
+     "away": 4.05
+    },
+    "cards": {
+     "home": 1.59,
+     "away": 1.97
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Lille",
+     "line": 2.5,
+     "prob": 0.8362
+    },
+    {
+     "stat": "shots",
+     "team": "Strasbourg",
+     "line": 7.5,
+     "prob": 0.7559
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "17:15",
+   "league": "Ligue1",
+   "home": "Paris FC",
+   "away": "Le Havre AC",
+   "lambda": [
+    1.776,
+    0.818
+   ],
+   "probs": {
+    "1": 0.5818,
+    "X": 0.2365,
+    "2": 0.1656,
+    "1X": 0.8627,
+    "X2": 0.4021,
+    "12": 0.7565,
+    "Over_1.5": 0.7372,
+    "Over_2.5": 0.48,
+    "Over_3.5": 0.2627,
+    "Under_1.5": 0.2651,
+    "Under_2.5": 0.5396,
+    "Under_3.5": 0.7397,
+    "H_over_0.5": 0.8293,
+    "A_over_0.5": 0.6093,
+    "H_over_1.5": 0.5272,
+    "A_over_1.5": 0.1976
+   },
+   "best": {
+    "market": "12",
+    "prob": 0.7565,
+    "odds": 1.25,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 15.61,
+     "away": 9.84
+    },
+    "sot": {
+     "home": 6.52,
+     "away": 3.06
+    },
+    "cards": {
+     "home": 2.32,
+     "away": 2.03
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "shots",
+     "team": "Le Havre AC",
+     "line": 6.5,
+     "prob": 0.8137
+    },
+    {
+     "stat": "sot",
+     "team": "Le Havre AC",
+     "line": 1.5,
+     "prob": 0.7692
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "17:30",
+   "league": "EPL",
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "lambda": [
+    2.115,
+    0.881
+   ],
+   "probs": {
+    "1": 0.6384,
+    "X": 0.2159,
+    "2": 0.1359,
+    "1X": 0.8652,
+    "X2": 0.3519,
+    "12": 0.7771,
+    "Over_1.5": 0.7752,
+    "Over_2.5": 0.5811,
+    "Over_3.5": 0.3519,
+    "Under_1.5": 0.1901,
+    "Under_2.5": 0.4241,
+    "Under_3.5": 0.6639,
+    "H_over_0.5": 0.8797,
+    "A_over_0.5": 0.6363,
+    "H_over_1.5": 0.659,
+    "A_over_1.5": 0.2205
+   },
+   "best": {
+    "market": "12",
+    "prob": 0.7771,
+    "odds": 1.21,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 13.1,
+     "away": 9.53
+    },
+    "sot": {
+     "home": 3.87,
+     "away": 3.47
+    },
+    "cards": {
+     "home": 1.47,
+     "away": 2.41
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Manchester City",
+     "line": 1.5,
+     "prob": 0.8652
+    },
+    {
+     "stat": "sot",
+     "team": "Tottenham Hotspur",
+     "line": 1.5,
+     "prob": 0.8235
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "18:00",
+   "league": "SerieA",
+   "home": "Parma",
+   "away": "Napoli",
+   "lambda": [
+    0.691,
+    1.478
+   ],
+   "probs": {
+    "1": 0.1725,
+    "X": 0.2678,
+    "2": 0.5436,
+    "1X": 0.4402,
+    "X2": 0.8558,
+    "12": 0.7288,
+    "Over_1.5": 0.6552,
+    "Over_2.5": 0.3689,
+    "Over_3.5": 0.1745,
+    "Under_1.5": 0.3606,
+    "Under_2.5": 0.6469,
+    "Under_3.5": 0.7908,
+    "H_over_0.5": 0.4988,
+    "A_over_0.5": 0.7854,
+    "H_over_1.5": 0.1526,
+    "A_over_1.5": 0.4348
+   },
+   "best": {
+    "market": "A_over_0.5",
+    "prob": 0.7854,
+    "odds": 1.2,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 12.26,
+     "away": 18.24
+    },
+    "sot": {
+     "home": 3.16,
+     "away": 6.16
+    },
+    "cards": {
+     "home": 2.3,
+     "away": 1.24
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Parma",
+     "line": 1.5,
+     "prob": 0.7836
+    },
+    {
+     "stat": "shots",
+     "team": "Parma",
+     "line": 9.5,
+     "prob": 0.7346
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "18:30",
+   "league": "LaLiga",
+   "home": "Málaga",
+   "away": "Elche",
+   "lambda": [
+    1.038,
+    1.756
+   ],
+   "probs": {
+    "1": 0.2193,
+    "X": 0.2419,
+    "2": 0.5264,
+    "1X": 0.4612,
+    "X2": 0.7737,
+    "12": 0.7512,
+    "Over_1.5": 0.76,
+    "Over_2.5": 0.5488,
+    "Over_3.5": 0.3068,
+    "Under_1.5": 0.2286,
+    "Under_2.5": 0.4708,
+    "Under_3.5": 0.7054,
+    "H_over_0.5": 0.6805,
+    "A_over_0.5": 0.8259,
+    "H_over_1.5": 0.2782,
+    "A_over_1.5": 0.5213
+   },
+   "best": {
+    "market": "X2",
+    "prob": 0.7737,
+    "odds": 1.22,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 13.83,
+     "away": 12.26
+    },
+    "sot": {
+     "home": 4.32,
+     "away": 5.93
+    },
+    "cards": {
+     "home": 2.85,
+     "away": 2.4
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Elche",
+     "line": 3.5,
+     "prob": 0.8054
+    },
+    {
+     "stat": "shots",
+     "team": "Málaga",
+     "line": 10.5,
+     "prob": 0.7672
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "18:30",
+   "league": "LaLiga",
+   "home": "Racing Santander",
+   "away": "Athletic Club",
+   "lambda": [
+    1.452,
+    1.979
+   ],
+   "probs": {
+    "1": 0.2802,
+    "X": 0.2235,
+    "2": 0.4963,
+    "1X": 0.5008,
+    "X2": 0.7164,
+    "12": 0.7696,
+    "Over_1.5": 0.782,
+    "Over_2.5": 0.6782,
+    "Over_3.5": 0.4483,
+    "Under_1.5": 0.1406,
+    "Under_2.5": 0.3339,
+    "Under_3.5": 0.5569,
+    "H_over_0.5": 0.7793,
+    "A_over_0.5": 0.8621,
+    "H_over_1.5": 0.4258,
+    "A_over_1.5": 0.639
+   },
+   "best": {
+    "market": "Over_1.5",
+    "prob": 0.782,
+    "odds": 1.21,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 14.8,
+     "away": 17.17
+    },
+    "sot": {
+     "home": 5.8,
+     "away": 5.23
+    },
+    "cards": {
+     "home": 1.71,
+     "away": 1.88
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Racing Santander",
+     "line": 3.5,
+     "prob": 0.7925
+    },
+    {
+     "stat": "shots",
+     "team": "Racing Santander",
+     "line": 11.5,
+     "prob": 0.7565
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "20:45",
+   "league": "Ligue1",
+   "home": "Lens",
+   "away": "Paris Saint-Germain",
+   "lambda": [
+    1.207,
+    1.667
+   ],
+   "probs": {
+    "1": 0.2733,
+    "X": 0.249,
+    "2": 0.4777,
+    "1X": 0.5195,
+    "X2": 0.7232,
+    "12": 0.7441,
+    "Over_1.5": 0.7734,
+    "Over_2.5": 0.5675,
+    "Over_3.5": 0.3244,
+    "Under_1.5": 0.2153,
+    "Under_2.5": 0.4521,
+    "Under_3.5": 0.6877,
+    "H_over_0.5": 0.705,
+    "A_over_0.5": 0.8097,
+    "H_over_1.5": 0.3399,
+    "A_over_1.5": 0.4963
+   },
+   "best": {
+    "market": "Over_1.5",
+    "prob": 0.7734,
+    "odds": 1.22,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 16.86,
+     "away": 13.7
+    },
+    "sot": {
+     "home": 6.78,
+     "away": 4.71
+    },
+    "cards": {
+     "home": 1.78,
+     "away": 1.23
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Paris Saint-Germain",
+     "line": 2.5,
+     "prob": 0.8113
+    },
+    {
+     "stat": "sot",
+     "team": "Lens",
+     "line": 4.5,
+     "prob": 0.7686
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "20:45",
+   "league": "SerieA",
+   "home": "Bologna",
+   "away": "Juventus",
+   "lambda": [
+    1.072,
+    1.246
+   ],
+   "probs": {
+    "1": 0.3149,
+    "X": 0.2848,
+    "2": 0.4004,
+    "1X": 0.5753,
+    "X2": 0.6958,
+    "12": 0.7118,
+    "Over_1.5": 0.6873,
+    "Over_2.5": 0.4088,
+    "Over_3.5": 0.2043,
+    "Under_1.5": 0.3248,
+    "Under_2.5": 0.5964,
+    "Under_3.5": 0.7843,
+    "H_over_0.5": 0.6777,
+    "A_over_0.5": 0.7164,
+    "H_over_1.5": 0.2907,
+    "A_over_1.5": 0.3539
+   },
+   "best": {
+    "market": "Under_3.5",
+    "prob": 0.7843,
+    "odds": 1.2,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 12.19,
+     "away": 14.3
+    },
+    "sot": {
+     "home": 3.7,
+     "away": 4.8
+    },
+    "cards": {
+     "home": 1.68,
+     "away": 2.17
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Bologna",
+     "line": 1.5,
+     "prob": 0.8487
+    },
+    {
+     "stat": "sot",
+     "team": "Juventus",
+     "line": 2.5,
+     "prob": 0.8206
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "21:00",
+   "league": "LaLiga",
+   "home": "Celta Vigo",
+   "away": "Deportivo",
+   "lambda": [
+    1.6,
+    1.012
+   ],
+   "probs": {
+    "1": 0.4946,
+    "X": 0.2572,
+    "2": 0.2359,
+    "1X": 0.7572,
+    "X2": 0.4931,
+    "12": 0.7394,
+    "Over_1.5": 0.741,
+    "Over_2.5": 0.4847,
+    "Over_3.5": 0.2667,
+    "Under_1.5": 0.2613,
+    "Under_2.5": 0.5349,
+    "Under_3.5": 0.7356,
+    "H_over_0.5": 0.8117,
+    "A_over_0.5": 0.6712,
+    "H_over_1.5": 0.4752,
+    "A_over_1.5": 0.2687
+   },
+   "best": {
+    "market": "1X",
+    "prob": 0.7572,
+    "odds": 1.25,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 13.54,
+     "away": 11.43
+    },
+    "sot": {
+     "home": 4.37,
+     "away": 3.88
+    },
+    "cards": {
+     "home": 1.53,
+     "away": 2.53
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Deportivo",
+     "line": 1.5,
+     "prob": 0.8661
+    },
+    {
+     "stat": "sot",
+     "team": "Celta Vigo",
+     "line": 2.5,
+     "prob": 0.7724
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "time": "21:30",
+   "league": "LigaPortugal",
+   "home": "Vitória de Guimaraes",
+   "away": "Rio Ave",
+   "lambda": [
+    1.551,
+    0.843
+   ],
+   "probs": {
+    "1": 0.5347,
+    "X": 0.2421,
+    "2": 0.2109,
+    "1X": 0.7822,
+    "X2": 0.453,
+    "12": 0.751,
+    "Over_1.5": 0.6955,
+    "Over_2.5": 0.4286,
+    "Over_3.5": 0.2199,
+    "Under_1.5": 0.3167,
+    "Under_2.5": 0.5766,
+    "Under_3.5": 0.7687,
+    "H_over_0.5": 0.8014,
+    "A_over_0.5": 0.6203,
+    "H_over_1.5": 0.459,
+    "A_over_1.5": 0.2067
+   },
+   "best": {
+    "market": "1X",
+    "prob": 0.7822,
+    "odds": 1.21,
+    "oddsEstimated": true
+   },
+   "expected_stats": {
+    "shots": {
+     "home": 18.49,
+     "away": 6.36
+    },
+    "sot": {
+     "home": 5.06,
+     "away": 2.81
+    },
+    "cards": {
+     "home": 2.4,
+     "away": 2.68
+    }
+   },
+   "stat_tips": [
+    {
+     "stat": "sot",
+     "team": "Rio Ave",
+     "line": 0.5,
+     "prob": 0.9143
+    },
+    {
+     "stat": "shots",
+     "team": "Rio Ave",
+     "line": 3.5,
+     "prob": 0.8328
     }
    ]
   }
