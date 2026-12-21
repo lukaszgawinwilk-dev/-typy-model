@@ -1,16 +1,16 @@
-# Test na historii – 2026-12-14
+# Test na historii – 2026-12-21
 
-Okno testowe: od 2025-12-10 (model dopasowywany co tydzień tylko na wcześniejszych meczach).
+Okno testowe: od 2025-12-18 (model dopasowywany co tydzień tylko na wcześniejszych meczach).
 
 ## Trafność strategii „najpewniejszy typ meczu”
 
 | Próg szansy | Typów | Trafność | Średni kurs | ROI (szac.) |
 |---|---|---|---|---|
-| 60% | 1430 | 75.5% | 1.24 | -6.2% |
-| 65% | 1428 | 75.6% | 1.24 | -6.2% |
-| 70% | 1380 | 76.3% | 1.24 | -5.5% |
-| 75% | 1106 | 76.8% | 1.22 | -6.0% |
-| 80% | 22 | 77.3% | 1.21 | -6.3% |
+| 60% | 1433 | 76.8% | 1.25 | -4.5% |
+| 65% | 1431 | 76.9% | 1.25 | -4.5% |
+| 70% | 1375 | 77.4% | 1.24 | -4.2% |
+| 75% | 1128 | 77.6% | 1.23 | -4.9% |
+| 80% | 9 | 77.8% | 1.20 | -6.2% |
 
 Wybrany próg: **70%** (najwyższa trafność przy średnim kursie ≥ 1.25).
 
@@ -18,19 +18,19 @@ Wybrany próg: **70%** (najwyższa trafność przy średnim kursie ≥ 1.25).
 
 | Liga | Mecze | Model | Model+rynek | Sam rynek | xi | Waga modelu |
 |---|---|---|---|---|---|---|
-| Bundesliga | 295 | 1.0012 | 0.9714 | 0.9714 | 0.001 | 0.0 |
-| Championship | 554 | 1.0767 | 1.0365 | 1.0365 | 0.003 | 0.0 |
-| EPL | 368 | 1.059 | 1.0381 | 1.0397 | 0.003 | 0.3 |
-| Ekstraklasa | 298 | 1.0467 | inf | inf | 0.001 | 1.0 |
-| LaLiga | 377 | 0.9728 | 0.959 | 0.959 | 0.001 | 0.0 |
-| LigaPortugal | 304 | 0.9305 | 0.9184 | 0.9194 | 0.003 | 0.3 |
-| Ligue1 | 287 | 0.9918 | 0.9808 | 0.9808 | 0.001 | 0.0 |
-| SerieA | 380 | 0.9485 | 0.94 | 0.9402 | 0.001 | 0.1 |
+| Bundesliga | 295 | 1.0045 | 0.9699 | 0.9699 | 0.001 | 0.0 |
+| Championship | 550 | 1.0782 | 1.0353 | 1.0353 | 0.003 | 0.0 |
+| EPL | 368 | 1.0604 | 1.042 | 1.045 | 0.003 | 0.3 |
+| Ekstraklasa | 306 | 1.0393 | inf | inf | 0.001 | 1.0 |
+| LaLiga | 378 | 0.9783 | 0.9618 | 0.9618 | 0.001 | 0.0 |
+| LigaPortugal | 304 | 0.9386 | 0.9252 | 0.926 | 0.003 | 0.2 |
+| Ligue1 | 287 | 1.0039 | 0.9933 | 0.9933 | 0.001 | 0.0 |
+| SerieA | 380 | 0.9522 | 0.9464 | 0.9474 | 0.0019 | 0.3 |
 
 ## Rynki statystyczne (linia 2–3 poniżej oczekiwanej wartości)
 
 | Rynek | Typów | Śr. szansa | Trafność |
 |---|---|---|---|
-| cards_total | 2505 | 81.6% | 81.6% |
-| shots | 5010 | 75.3% | 74.4% |
-| sot | 4994 | 80.0% | 81.1% |
+| cards_total | 2502 | 81.6% | 81.8% |
+| shots | 5004 | 75.3% | 74.4% |
+| sot | 4990 | 80.0% | 81.1% |
