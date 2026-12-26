@@ -33,8 +33,8 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2026-12-30,20:30,EPL,Fulham,Arsenal,,4.2,,,,espn
 2026-12-30,20:30,EPL,Manchester United,Sunderland,,4.1,,,,espn
 2026-12-30,20:30,EPL,Newcastle United,Nottingham Forest,,3.6,,,,espn
-2026-12-30,21:15,EPL,Aston Villa,Liverpool,,4.0,,,,espn
-2026-12-30,21:15,EPL,Ipswich Town,Chelsea,,4.2,,,,espn
+2026-12-30,21:15,EPL,Aston Villa,Liverpool,,3.9,,,,espn
+2026-12-30,21:15,EPL,Ipswich Town,Chelsea,,4.3,,,,espn
 2027-01-01,21:00,EPL,Leeds United,Everton,,,,,,espn
 2027-01-02,13:30,EPL,Brighton & Hove Albion,Manchester United,,,,,,espn
 2027-01-02,16:00,EPL,Arsenal,Ipswich Town,,,,,,espn
@@ -90,6 +90,9 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2027-01-03,21:00,LaLiga,Celta Vigo,Deportivo,,3.55,,,,espn
 2027-01-04,21:00,LaLiga,Real Betis,Alavés,,4.1,,,,espn
 2027-01-08,21:00,LaLiga,Elche,Getafe,,3.1,,,,espn
+2027-01-09,14:00,LaLiga,Atlético Madrid,Racing Santander,,7.5,,,,espn
+2027-01-09,16:15,LaLiga,Deportivo,Rayo Vallecano,,3.35,,,,espn
+2027-01-09,21:00,LaLiga,Real Madrid,Levante,,13.0,,,,espn
 2027-01-02,12:30,SerieA,Cagliari,Genoa,,2.85,,,,espn
 2027-01-02,15:00,SerieA,Fiorentina,Lazio,,3.65,,,,espn
 2027-01-02,15:00,SerieA,Torino,Venezia,,3.15,,,,espn
@@ -110,7 +113,16 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2027-01-06,20:45,SerieA,Lazio,Internazionale,,3.55,,,,espn
 2027-01-07,18:30,SerieA,Sassuolo,Udinese,,3.3,,,,espn
 2027-01-07,20:45,SerieA,Napoli,Cagliari,,4.5,,,,espn
+2027-01-09,15:00,SerieA,Monza,Frosinone,,,,,,espn
+2027-01-09,18:00,SerieA,AS Roma,AC Milan,,,,,,espn
+2027-01-09,20:45,SerieA,Bologna,Genoa,,,,,,espn
 2027-01-08,20:30,Bundesliga,Borussia Dortmund,Mainz,,4.0,,,,espn
+2027-01-09,15:30,Bundesliga,Eintracht Frankfurt,Schalke 04,,4.2,,,,espn
+2027-01-09,15:30,Bundesliga,FC Cologne,SC Freiburg,,3.35,,,,espn
+2027-01-09,15:30,Bundesliga,SC Paderborn 07,RB Leipzig,,4.6,,,,espn
+2027-01-09,15:30,Bundesliga,TSG Hoffenheim,SV Elversberg,,4.3,,,,espn
+2027-01-09,15:30,Bundesliga,VfB Stuttgart,FC Augsburg,,4.3,,,,espn
+2027-01-09,18:30,Bundesliga,Borussia Mönchengladbach,Bayern Munich,,5.5,,,,espn
 2027-01-02,17:00,Ligue1,Brest,Marseille,,3.6,,,,espn
 2027-01-02,21:00,Ligue1,AS Monaco,Nice,,3.65,,,,espn
 2027-01-02,21:00,Ligue1,Lorient,AJ Auxerre,,3.65,,,,espn
