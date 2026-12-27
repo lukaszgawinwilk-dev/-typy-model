@@ -1,48 +1,29 @@
 date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
-2026-12-26,12:30,EPL,Aston Villa,Leeds,2.16,3.45,3.2,1.82,1.91,football-data
-2026-12-26,15:00,EPL,Everton,Sunderland,1.85,3.43,4.3,2.08,1.69,football-data
-2026-12-26,15:00,EPL,Fulham,Brighton,3.88,3.62,1.88,1.76,1.99,football-data
-2026-12-26,15:00,EPL,Ipswich,Brentford,4.47,4.08,1.68,1.58,2.27,football-data
-2026-12-26,15:00,EPL,Tottenham,Bournemouth,2.22,3.5,3.02,1.71,2.06,football-data
-2026-12-26,17:30,EPL,Hull,Liverpool,5.44,4.42,1.52,1.55,2.36,football-data
-2026-12-26,20:00,EPL,Newcastle,Man City,3.72,3.94,1.84,1.51,2.48,football-data
 2026-12-27,14:00,EPL,Coventry,Chelsea,4.62,4.27,1.63,1.5,2.48,football-data
 2026-12-27,16:30,EPL,Man United,Nott'm Forest,2.0,3.68,3.38,1.61,2.23,football-data
 2026-12-27,19:00,EPL,Crystal Palace,Arsenal,6.69,4.76,1.41,1.55,2.34,football-data
-2026-12-26,12:30,Championship,Bolton,Burnley,2.24,3.6,2.88,1.63,2.21,football-data
-2026-12-26,12:30,Championship,Sheffield United,Middlesbrough,3.16,3.46,2.16,1.83,1.91,football-data
-2026-12-26,15:00,Championship,Blackburn,Birmingham,3.4,3.52,2.04,1.77,1.96,football-data
-2026-12-26,15:00,Championship,Cardiff,Millwall,2.07,3.82,3.08,1.43,2.68,football-data
-2026-12-26,15:00,Championship,Charlton,Southampton,3.66,3.72,1.89,1.67,2.13,football-data
-2026-12-26,15:00,Championship,Lincoln,West Brom,3.92,3.32,1.94,2.14,1.65,football-data
-2026-12-26,15:00,Championship,Portsmouth,Watford,1.91,3.43,3.89,2.01,1.74,football-data
-2026-12-26,15:00,Championship,Preston,Derby,2.4,3.28,2.86,1.94,1.79,football-data
-2026-12-26,15:00,Championship,QPR,Bristol City,1.66,3.94,4.67,1.68,2.1,football-data
-2026-12-26,15:00,Championship,Stoke,Wrexham,2.23,3.04,3.43,2.46,1.51,football-data
-2026-12-26,15:00,Championship,West Ham,Norwich,1.7,3.95,4.35,1.58,2.28,football-data
-2026-12-26,15:00,Championship,Wolves,Swansea,1.52,4.26,5.63,1.64,2.17,football-data
 2026-12-27,15:30,LigaPortugal,Santa Clara,Estrela,1.97,3.37,3.65,1.98,1.75,football-data
 2026-12-28,18:00,LigaPortugal,Maritimo,Sp Braga,4.95,3.72,1.64,1.87,1.84,football-data
 2026-12-28,18:45,LigaPortugal,Gil Vicente,Arouca,2.04,3.28,3.52,2.04,1.7,football-data
 2026-12-28,20:45,LigaPortugal,Porto,Nacional,1.09,9.53,20.22,1.32,3.15,football-data
-2026-12-29,20:30,EPL,Hull City,Leeds United,,3.6,,,,espn
-2026-12-29,20:30,EPL,Tottenham Hotspur,Brighton & Hove Albion,,3.5,,,,espn
-2026-12-29,21:15,EPL,Everton,Manchester City,,4.1,,,,espn
+2026-12-29,20:30,EPL,Hull City,Leeds United,,3.65,,,,espn
+2026-12-29,20:30,EPL,Tottenham Hotspur,Brighton & Hove Albion,,3.4,,,,espn
+2026-12-29,21:15,EPL,Everton,Manchester City,,4.2,,,,espn
 2026-12-30,20:30,EPL,Coventry City,Brentford,,4.0,,,,espn
 2026-12-30,20:30,EPL,Crystal Palace,AFC Bournemouth,,3.75,,,,espn
 2026-12-30,20:30,EPL,Fulham,Arsenal,,4.5,,,,espn
-2026-12-30,20:30,EPL,Manchester United,Sunderland,,4.1,,,,espn
+2026-12-30,20:30,EPL,Manchester United,Sunderland,,4.2,,,,espn
 2026-12-30,20:30,EPL,Newcastle United,Nottingham Forest,,3.6,,,,espn
 2026-12-30,21:15,EPL,Aston Villa,Liverpool,,3.85,,,,espn
 2026-12-30,21:15,EPL,Ipswich Town,Chelsea,,4.3,,,,espn
-2027-01-01,21:00,EPL,Leeds United,Everton,,,,,,espn
-2027-01-02,13:30,EPL,Brighton & Hove Albion,Manchester United,,,,,,espn
-2027-01-02,16:00,EPL,Arsenal,Ipswich Town,,,,,,espn
-2027-01-02,16:00,EPL,Brentford,Crystal Palace,,,,,,espn
-2027-01-02,16:00,EPL,Liverpool,Coventry City,,,,,,espn
-2027-01-02,16:00,EPL,Nottingham Forest,Fulham,,,,,,espn
-2027-01-02,16:00,EPL,Sunderland,Hull City,,,,,,espn
-2027-01-02,18:30,EPL,AFC Bournemouth,Aston Villa,,,,,,espn
+2027-01-01,21:00,EPL,Leeds United,Everton,,3.45,,,,espn
+2027-01-02,13:30,EPL,Brighton & Hove Albion,Manchester United,,4.3,,,,espn
+2027-01-02,16:00,EPL,Arsenal,Ipswich Town,,7.5,,,,espn
+2027-01-02,16:00,EPL,Brentford,Crystal Palace,,4.4,,,,espn
+2027-01-02,16:00,EPL,Liverpool,Coventry City,,6.5,,,,espn
+2027-01-02,16:00,EPL,Nottingham Forest,Fulham,,3.5,,,,espn
+2027-01-02,16:00,EPL,Sunderland,Hull City,,3.3,,,,espn
+2027-01-02,18:30,EPL,AFC Bournemouth,Aston Villa,,3.7,,,,espn
 2027-01-03,15:00,EPL,Chelsea,Newcastle United,,,,,,espn
 2027-01-03,17:30,EPL,Manchester City,Tottenham Hotspur,,,,,,espn
 2027-01-05,20:30,EPL,Arsenal,Brentford,,,,,,espn
@@ -55,13 +36,13 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2027-01-06,20:30,EPL,Ipswich Town,Coventry City,,,,,,espn
 2027-01-06,21:15,EPL,Leeds United,Manchester City,,,,,,espn
 2027-01-07,21:00,EPL,Manchester United,Newcastle United,,,,,,espn
-2026-12-29,19:00,Championship,Wrexham,Blackburn Rovers,,3.65,,,,espn
+2026-12-29,19:00,Championship,Wrexham,Blackburn Rovers,,3.7,,,,espn
 2026-12-29,20:45,Championship,Bristol City,Stoke City,,3.4,,,,espn
 2026-12-29,20:45,Championship,Burnley,Lincoln City,,3.45,,,,espn
 2026-12-29,20:45,Championship,Derby County,Sheffield United,,3.4,,,,espn
 2026-12-29,20:45,Championship,Middlesbrough,Bolton Wanderers,,5.5,,,,espn
 2026-12-29,20:45,Championship,Millwall,Portsmouth,,3.4,,,,espn
-2026-12-29,20:45,Championship,Norwich City,Charlton Athletic,,4.5,,,,espn
+2026-12-29,20:45,Championship,Norwich City,Charlton Athletic,,4.6,,,,espn
 2026-12-29,20:45,Championship,Swansea City,Queens Park Rangers,,3.6,,,,espn
 2026-12-29,20:45,Championship,Watford,Wolverhampton Wanderers,,4.6,,,,espn
 2026-12-29,20:45,Championship,West Bromwich Albion,Preston North End,,5.0,,,,espn
@@ -93,6 +74,11 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2027-01-09,14:00,LaLiga,Atlético Madrid,Racing Santander,,7.5,,,,espn
 2027-01-09,16:15,LaLiga,Deportivo,Rayo Vallecano,,3.35,,,,espn
 2027-01-09,21:00,LaLiga,Real Madrid,Levante,,13.0,,,,espn
+2027-01-10,14:00,LaLiga,Alavés,Real Sociedad,,3.45,,,,espn
+2027-01-10,16:15,LaLiga,Espanyol,Real Betis,,3.45,,,,espn
+2027-01-10,16:15,LaLiga,Valencia,Málaga,,3.85,,,,espn
+2027-01-10,18:30,LaLiga,Athletic Club,Villarreal,,3.85,,,,espn
+2027-01-10,21:00,LaLiga,Osasuna,Barcelona,,6.5,,,,espn
 2027-01-02,12:30,SerieA,Cagliari,Genoa,,2.85,,,,espn
 2027-01-02,15:00,SerieA,Fiorentina,Lazio,,3.65,,,,espn
 2027-01-02,15:00,SerieA,Torino,Venezia,,3.15,,,,espn
@@ -116,6 +102,11 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2027-01-09,15:00,SerieA,Monza,Frosinone,,,,,,espn
 2027-01-09,18:00,SerieA,AS Roma,AC Milan,,,,,,espn
 2027-01-09,20:45,SerieA,Bologna,Genoa,,,,,,espn
+2027-01-10,12:30,SerieA,Como,Lazio,,,,,,espn
+2027-01-10,15:00,SerieA,Fiorentina,Lecce,,,,,,espn
+2027-01-10,15:00,SerieA,Parma,Venezia,,,,,,espn
+2027-01-10,18:00,SerieA,Torino,Atalanta,,,,,,espn
+2027-01-10,20:45,SerieA,Internazionale,Juventus,,,,,,espn
 2027-01-08,20:30,Bundesliga,Borussia Dortmund,Mainz,,4.0,,,,espn
 2027-01-09,15:30,Bundesliga,Eintracht Frankfurt,Schalke 04,,4.2,,,,espn
 2027-01-09,15:30,Bundesliga,FC Cologne,SC Freiburg,,3.35,,,,espn
@@ -123,6 +114,8 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2027-01-09,15:30,Bundesliga,TSG Hoffenheim,SV Elversberg,,4.3,,,,espn
 2027-01-09,15:30,Bundesliga,VfB Stuttgart,FC Augsburg,,4.3,,,,espn
 2027-01-09,18:30,Bundesliga,Borussia Mönchengladbach,Bayern Munich,,5.5,,,,espn
+2027-01-10,15:30,Bundesliga,Werder Bremen,1. FC Union Berlin,,4.3,,,,espn
+2027-01-10,17:30,Bundesliga,Hamburg SV,Bayer Leverkusen,,4.6,,,,espn
 2027-01-02,17:00,Ligue1,Brest,Marseille,,3.6,,,,espn
 2027-01-02,21:00,Ligue1,AS Monaco,Nice,,3.65,,,,espn
 2027-01-02,21:00,Ligue1,Lorient,AJ Auxerre,,3.65,,,,espn
@@ -139,3 +132,9 @@ date,time,league,home,away,odds_h,odds_d,odds_a,odds_o25,odds_u25,source
 2027-01-03,16:30,LigaPortugal,Moreirense,Académico de Viseu,,,,,,espn
 2027-01-03,21:30,LigaPortugal,Vitória de Guimaraes,Rio Ave,,,,,,espn
 2027-01-04,21:15,LigaPortugal,Estoril,Maritimo,,,,,,espn
+2027-01-10,16:30,LigaPortugal,Alverca,Maritimo,,,,,,espn
+2027-01-10,16:30,LigaPortugal,C.D. Nacional,Gil Vicente,,,,,,espn
+2027-01-10,21:00,LigaPortugal,Académico de Viseu,Casa Pia,,,,,,espn
+2027-01-10,21:00,LigaPortugal,Arouca,Benfica,,,,,,espn
+2027-01-10,21:00,LigaPortugal,Braga,FC Porto,,,,,,espn
+2027-01-10,21:00,LigaPortugal,Rio Ave,Moreirense,,,,,,espn
